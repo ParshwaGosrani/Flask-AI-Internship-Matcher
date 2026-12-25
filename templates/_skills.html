@@ -1,0 +1,36 @@
+{% set pill = 'badge rounded-pill text-wrap text-break text-start' %}
+
+{% macro score_badge(percentage) %}
+{% set label, colours = ('Strong match', 'text-bg-success') if percentage >= 70
+    else ('Good match', 'bg-success-subtle text-success-emphasis') if percentage >= 50
+    else ('Fair match', 'bg-warning-subtle text-warning-emphasis') if percentage >= 30
+    else ('Weak match', 'bg-secondary-subtle text-secondary-emphasis') %}
+<span class="badge rounded-pill {{ colours }}">{{ percentage | round | int }}% &middot; {{ label }}</span>
+{% endmacro %}
+
+{% macro skill_badges(match, matched_title, missing_title, whose) %}
+{% if match.matched_skills %}
+<div class="mt-3">
+    <h3 class="h6 mb-2">{{ matched_title }}</h3>
+    <div class="d-flex flex-wrap gap-2">
+    {% for item in match.matched_skills %}
+        {% if item.similar_to %}
+        <span class="{{ pill }} bg-success-subtle text-success-emphasis">{{ item.skill }} (similar to {{ whose }} {{ item.similar_to }})</span>
+        {% else %}
+        <span class="{{ pill }} text-bg-success">{{ item.skill }}</span>
+        {% endif %}
+    {% endfor %}
+    </div>
+</div>
+{% endif %}
+{% if match.missing_skills %}
+<div class="mt-3">
+    <h3 class="h6 mb-2">{{ missing_title }}</h3>
+    <div class="d-flex flex-wrap gap-2">
+    {% for skill in match.missing_skills %}
+        <span class="{{ pill }} bg-secondary-subtle text-secondary-emphasis">{{ skill }}</span>
+    {% endfor %}
+    </div>
+</div>
+{% endif %}
+{% endmacro %}

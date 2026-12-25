@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+{% from '_skills.html' import score_badge, skill_badges %}
+{% from '_status.html' import status_badge %}
+
+{% block title %}Applicants{% endblock %}
+
+{% block content %}
+<div class="page">
+    <a href="{{ url_for('employer_profile') }}">&larr; Back to Dashboard</a>
+    <h1 class="h3 mt-3">Applicants for {{ internship.position_offered }}</h1>
+    <p class="text-muted mb-4">{% if applicants %}{{ applicants | length }} in total, best match first.{% else %}No one has applied yet.{% endif %}</p>
+
+    {% for applicant in applicants %}
+    <div class="card mb-3">
+        <div class="card-body p-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <h2 class="h5 mb-0">{{ applicant.name }}</h2>
+                <div class="d-flex flex-wrap gap-2">
+                    {{ status_badge(applicant.application.status) }}
+                    {{ score_badge(applicant.match_percentage) }}
+                </div>
+            </div>
+            <p class="mb-0">
+                <a href="mailto:{{ applicant.email }}">{{ applicant.email }}</a>{% if applicant.phone %} &middot; {{ applicant.phone }}{% endif %}
+            </p>
+
+            {{ skill_badges(applicant, 'Matching skills', 'Missing skills', 'their') }}
+
+            <details class="mt-3">
+                <summary>More about {{ applicant.name }}</summary>
+                <dl class="row mt-3 mb-0">
+                    <dt class="col-sm-3">Education</dt><dd class="col-sm-9">{{ applicant.academic_background or 'Not specified' }}</dd>
+                    <dt class="col-sm-3">All skills</dt><dd class="col-sm-9">{{ applicant.skills or 'Not specified' }}</dd>
+                    <dt class="col-sm-3">Location</dt><dd class="col-sm-9">{{ applicant.location or 'Not specified' }}</dd>
+                    <dt class="col-sm-3">Applied on</dt><dd class="col-sm-9 mb-0">{{ applicant.application.applied_at.strftime('%d %b %Y') }}</dd>
+                </dl>
+            </details>
+
+            <div class="d-flex flex-wrap gap-2 mt-4">
+            {% for status, label, colour in [('Shortlisted', 'Shortlist', 'primary'), ('Accepted', 'Accept', 'outline-success'), ('Rejected', 'Reject', 'outline-danger')] %}
+                {% if status != applicant.application.status %}
+                <form method="post" action="{{ url_for('set_application_status', internship_id=internship._id, student_id=applicant._id) }}">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input type="hidden" name="status" value="{{ status }}">
+                    <button type="submit" class="btn btn-{{ colour }}">{{ label }}</button>
+                </form>
+                {% endif %}
+            {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

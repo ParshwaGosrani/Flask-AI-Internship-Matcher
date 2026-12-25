@@ -1,0 +1,2434 @@
+skill_a,skill_b,score
+Google Ads,Copywriting,0.3
+GST,Taxation,0.8
+Bootstrap 5,Bootstrap,1.0
+Illustrator,Graphic Design,0.8
+XGBoost,Malware Analysis,0.1
+Economics,Econometrics,0.5
+Logistics,Procurement,0.4
+IoT,Android Development,0.2
+Photography,Videography,0.6
+Pandas,Data Analysis,0.8
+Python,Go,0.3
+jQuery,STAAD.Pro,0.0
+User Research,UX Design,0.7
+Meta Ads,Social Media Marketing,0.6
+OOP,Design Patterns,0.6
+Statistical Analysis,Statistics,0.9
+Lead Gen,Lead Generation,1.0
+Ansys,Instagram Marketing,0.0
+MongoDB,MySQL,0.4
+Slack,Microsoft Teams,0.7
+TallyPrime,Tally,1.0
+TensorFlow,Deep Learning,0.8
+SDLC,Software Development Life Cycle,1.0
+Nginx,InDesign,0.0
+Excel,Jira,0.2
+Growth Hacking,Digital Marketing,0.7
+Computer Vision,FPGA,0.0
+Python,Arduino,0.2
+Podcast Editing,Vue.js,0.0
+Attention to Detail,Data Entry,0.3
+Premiere Pro,DaVinci Resolve,0.7
+Computer Vision,Adaptability,0.0
+AutoCAD,3D Printing,0.3
+Excel,Machine Learning,0.2
+MQTT,Bluetooth Low Energy,0.3
+React,Node.js,0.3
+Google Cloud,Google Ads,0.1
+Blog Writing,jQuery,0.0
+Machine Learning,Big Data,0.3
+A/B Testing,Unit Testing,0.1
+Embedded C,Embedded Systems,0.8
+Team Management,Stakeholder Management,0.4
+PyTorch,Keras,0.7
+Data Entry,Data Mining,0.1
+Sentiment Analysis,Structural Analysis,0.0
+Google Analytics,Excel,0.2
+Flutter,Mobile App Development,0.8
+Typography,Payroll,0.0
+Instagram Marketing,PHP,0.0
+Arduino,Raspberry Pi,0.6
+After Effects,Adobe After Effects,1.0
+PHP,Embedded C,0.0
+Unit Testing,Software Testing,0.8
+Unix,Linux,0.9
+User Experience Design,UX Design,1.0
+SolidWorks,CAD,0.9
+Journalism,Public Relations,0.4
+KiCad,Svelte,0.0
+Ansys,FEA,0.9
+Burp Suite,Teamwork,0.0
+PHP,Java,0.3
+React,Vue.js,0.6
+XGBoost,Brand Management,0.0
+Arduino,Embedded C,0.7
+Podman,Docker,0.8
+Frontend Development,Full Stack Development,0.8
+PHP,JavaScript,0.3
+Swift,JavaScript,0.3
+EDA,Exploratory Data Analysis,1.0
+Verilog,VLSI,0.7
+Jira,Trello,0.7
+RAG,Retrieval Augmented Generation,1.0
+YOLO,Object Detection,0.9
+Tally,Zoho Books,0.7
+Object Detection,Object Oriented Programming,0.1
+Core Java,Java,1.0
+Node.js,Deno,0.7
+Accounting,Banking Operations,0.4
+Webflow,Web Design,0.8
+Jenkins,CNC Machining,0.0
+Ladder Logic,PLC,0.9
+Computer Architecture,Architectural Design,0.0
+Verilog,FPGA,0.8
+Legal Research,User Research,0.1
+Communication,Negotiation,0.4
+Interview Scheduling,Recruitment,0.6
+Event Management,Project Management,0.5
+Vue.js,Copywriting,0.0
+Google Ads,Meta Ads,0.7
+Postman,Swagger,0.6
+Logo Design,Employee Engagement,0.0
+Journalism,Video Editing,0.2
+Docker,Node.js,0.3
+Load Testing,Material Testing,0.0
+UI Design,Graphic Design,0.5
+Photoshop,Illustrator,0.6
+Control Systems,Robotics,0.6
+Excel,Data Analysis,0.7
+Problem-Solving Skills,Problem Solving,1.0
+Power Electronics,Circuit Design,0.5
+IaC,Infrastructure as Code,1.0
+Customer Relationship Management,Relational Databases,0.0
+SCADA,Industrial Automation,0.8
+Vue.js,Conflict Resolution,0.0
+SEM,Search Engine Marketing,1.0
+C,C#,0.3
+GraphQL,Time Management,0.0
+Docker,DevOps,0.7
+CCNA,Networking,0.9
+ISO 27001,Security Compliance,0.8
+Vulnerability Assessment,Penetration Testing,0.8
+Networking,Cybersecurity,0.5
+Spoken English,English Speaking,1.0
+HVAC,Terraform,0.0
+Proofreading,Copy Editing,0.9
+Wireframing,UI Design,0.6
+Account Management,Accounting,0.1
+Kubernetes,AWS,0.4
+Signal Processing,Word Processing,0.0
+Salesforce,CRM,0.9
+MS Excel,Tally,0.3
+Neural Networks,Deep Learning,0.9
+Reaction Engineering,React,0.0
+Blender,3D Animation,0.8
+Critical Thinking,Decision Making,0.5
+Qlik Sense,Tableau,0.7
+Automation Testing,Test Automation,1.0
+Azure,Microsoft Azure,1.0
+GST Filing,GST,0.9
+Access Control,Quality Control,0.0
+Fashion Design,VLSI Design,0.0
+PPT,PowerPoint,1.0
+Conflict Resolution,Negotiation,0.6
+Cisco Packet Tracer,Networking,0.8
+Cyber Security,Cybersecurity,1.0
+Additive Manufacturing,3D Printing,1.0
+Staad Pro,STAAD.Pro,1.0
+Social Engineering,Social Media Marketing,0.0
+Talent Acquisition,Recruitment,1.0
+Communication,Teamwork,0.4
+Reinforcement Learning,NLP,0.3
+Logistics,Supply Chain,0.8
+Firewalls,Network Security,0.8
+Android Development,Web Development,0.3
+DL,Deep Learning,1.0
+Network Security,Social Networking,0.1
+Presentation Skills,Presenting,1.0
+Verbal Communication,Oral Communication,1.0
+Blender,Tender Management,0.0
+Cloud Security,Social Engineering,0.2
+Malware Analysis,Reverse Engineering,0.7
+Branding,Graphic Design,0.5
+MS Project,Project Planning,0.8
+Security Audit,Risk Assessment,0.6
+Docker,Containerization,0.9
+Appium,Selenium,0.7
+HubSpot,Salesforce,0.6
+Burp Suite,Tailwind CSS,0.1
+MS Office,Microsoft Office,1.0
+Budgeting,Project Management,0.3
+MATLAB,Control Systems,0.4
+HTML,PHP,0.3
+Proteus,Circuit Simulation,0.8
+Embedded C,C++,0.5
+Helm,Kubernetes,0.7
+Project Management,Operations Management,0.4
+Technical SEO,SEO,0.9
+MATLAB,MS Excel,0.3
+C++ Programming,C++,1.0
+Economics,Statistics,0.4
+Quality Control,Software Testing,0.2
+Employee Relations,Public Relations,0.2
+Agile,Project Management,0.6
+Campus Hiring,Recruitment,0.9
+Analog Electronics,Circuit Design,0.8
+Manual Testing,Software Testing,0.9
+Project Management,Time Management,0.4
+ETL,Data Pipelines,0.9
+SolidWorks,Recruitment,0.0
+Android App Development,Android Development,1.0
+Kubernetes,Figma,0.0
+HTML,Frontend Development,0.6
+Financial Modeling,Statistical Modeling,0.2
+SEO,Social Media Marketing,0.4
+Equity Research,jQuery,0.0
+Training and Development,Learning and Development,1.0
+Flutter,React,0.3
+Drones,Robotics,0.5
+Time Management,Leadership,0.3
+Angular,TypeScript,0.5
+Metasploit,Employee Engagement,0.0
+Mobile UI,Mobile UI Design,1.0
+VLSI,SEO,0.0
+Negotiation,Procurement,0.4
+NLP,Inside Sales,0.0
+Public Relations,Public Speaking,0.3
+Keras,TensorFlow,0.9
+Tally ERP 9,Tally,1.0
+Data Analysis,SQL,0.5
+Blender,After Effects,0.3
+Sys Admin,System Administration,1.0
+CI/CD,Test Automation,0.3
+Client Relationship Management,Account Management,0.9
+HR Operations,HR Management,0.9
+Rhino 3D,SketchUp,0.6
+Scikit Learn,Scikit-learn,1.0
+MERN Stack,Full Stack Development,0.9
+Videography,Labor Law,0.0
+Copywriting,React,0.0
+Machine Design,Prometheus,0.0
+Airflow,Apache Airflow,1.0
+Apache Spark,Big Data,0.8
+Jest,Unit Testing,0.8
+QA,Quality Assurance,1.0
+RTOS,Real Time Operating Systems,1.0
+MongoDB,CouchDB,0.7
+Nginx,Apache HTTP Server,0.7
+Ansys Fluent,CFD,0.9
+TDD,Test Driven Development,1.0
+Public Speaking,Presentation Skills,0.9
+ESP32,Microcontrollers,0.8
+Data Engineering,Data Science,0.5
+MLOps,DevOps,0.5
+Employee Engagement,AWS Lambda,0.0
+People Skills,Interpersonal Skills,1.0
+Market Research,Product Management,0.5
+Google Ads,PyTorch,0.0
+Mailchimp,Email Marketing,0.9
+Jenkins,CI/CD,0.8
+System Design,Microservices,0.6
+Adobe Lightroom,Lightroom,1.0
+Blog Writing,Nmap,0.0
+RabbitMQ,Message Queues,0.9
+Business Intelligence,Artificial Intelligence,0.1
+Postman,REST APIs,0.6
+Nmap,HVAC,0.0
+CAD,Computer Aided Design,1.0
+Express.js,Node.js,0.9
+Arduino,Robotics,0.6
+OWASP Top 10,Web Application Security,0.9
+Financial Analysis,Business Analysis,0.3
+Kanban,Agile,0.8
+User Research,Data Analysis,0.3
+SAP,Oracle ERP,0.6
+Facebook Ads,Meta Ads,1.0
+Software Architecture,System Design,0.9
+SwiftUI,iOS Development,0.8
+QA,Software Testing,0.9
+Stock Market,Portfolio Management,0.6
+NestJS,Node.js,0.8
+SEO,Email Marketing,0.3
+Marketing Automation,Industrial Automation,0.1
+AutoCAD,SketchUp,0.4
+Conflict Resolution,Machine Design,0.0
+Laravel,PHP,0.5
+R,Java,0.2
+Payroll,HR Operations,0.7
+Account Management,Computer Vision,0.0
+MATLAB,Python,0.5
+Pandas,Excel,0.4
+Cloud Computing,Cybersecurity,0.3
+PLC,Industrial Automation,0.8
+Academic Writing,Content Writing,0.4
+Autodesk Revit,Revit,1.0
+HTML,Node.js,0.2
+Premiere Pro,After Effects,0.5
+AWS EC2,AWS,0.7
+Corporate Communication,Serial Communication,0.0
+MongoDB,Cassandra,0.5
+Multitasking,Time Management,0.6
+CSS,Frontend Development,0.6
+Payroll,Computer Vision,0.0
+Image Processing,Computer Vision,0.8
+Usability Testing,Unit Testing,0.1
+Excel Macros,VBA,0.9
+Next.js,Accounts Payable,0.0
+Analog Electronics,Digital Electronics,0.5
+Blog Writing,Content Writing,0.9
+Python 3,Python,1.0
+OOP,SOP Writing,0.0
+Robot Framework,Robotics,0.1
+Nginx,Videography,0.0
+Labor Law,HR Compliance,0.7
+Blog Writing,STM32,0.0
+Salesforce,SQL,0.1
+Project Management,Business Analysis,0.4
+Agile/Scrum,Agile,0.9
+SolidWorks,CNC Machining,0.3
+Hadoop,Apache Hadoop,1.0
+Microsoft Project,MS Project,1.0
+Ansible,Terraform,0.5
+Lead Generation,Digital Marketing,0.5
+Email Marketing,Copywriting,0.4
+Machine Design,SolidWorks,0.6
+Vue.js,GD&T,0.0
+Verilog,PCB Design,0.2
+Django,Python,0.5
+Problem Solving,Teamwork,0.2
+Recruitment,Sales,0.2
+Game Dev,Game Development,1.0
+Routing and Switching,CCNA,0.9
+NLP,Deep Learning,0.6
+Kubernetes,UX Research,0.0
+Taxation,Auditing,0.4
+Campus Hiring,Logo Design,0.0
+Beautiful Soup,Web Scraping,0.9
+KiCad,Altium Designer,0.7
+MongoDB,Node.js,0.3
+Kafka,RabbitMQ,0.6
+Hadoop,Big Data,0.8
+Cisco CCNA,CCNA,1.0
+Critical Path Method,Critical Thinking,0.1
+Website Design,Web Design,1.0
+User Stories,Requirements Gathering,0.8
+Selenium,Cypress,0.7
+Book Keeping,Bookkeeping,1.0
+Jira,Confluence,0.5
+Prometheus,Monitoring,0.8
+Data Wrangling,Data Cleaning,0.9
+ETABS,Structural Analysis,0.8
+DSP,Image Processing,0.5
+LangChain,LLMs,0.8
+Budgeting,Accounting,0.5
+Nmap,GST Filing,0.0
+Cryptography,Cybersecurity,0.6
+Design Thinking,Problem Solving,0.4
+Team Player,Teamwork,1.0
+Recruitment,Employee Engagement,0.4
+Proofreading,Django,0.0
+Social Media Marketing,Content Writing,0.4
+Agile,Software Testing,0.2
+GST,Income Tax Filing,0.5
+Tailwind CSS,Wind Energy,0.0
+ASP.NET Core,C#,0.5
+JMeter,Postman,0.4
+Market Research,Data Analysis,0.4
+Scriptwriting,Copywriting,0.4
+WebDev,Web Development,1.0
+Sound Design,Video Editing,0.4
+Docker,Employee Engagement,0.0
+Graphic Design,UI/UX Design,0.5
+Business Analysis,Stakeholder Management,0.5
+Quality Control,Version Control,0.0
+ESP-32,ESP32,1.0
+RTOS,Linux,0.3
+Account Management,Sales,0.6
+User Interviews,User Research,0.8
+Digital Marketing,Product Management,0.2
+Model Deployment,MLOps,0.8
+3D Modeling,Game Development,0.4
+Flutter,Android Development,0.5
+Content Writing,Content Marketing,0.6
+Leadership Skills,Leadership,1.0
+Microservices,Heat Transfer,0.0
+Cold Calling,Inside Sales,0.8
+Shopify,E-commerce,0.5
+Illustrator,Vector Illustration,0.9
+PCB Designing,PCB Design,1.0
+Node.js,Spring Boot,0.5
+PLC,PL/SQL,0.0
+VLSI,Spring Boot,0.0
+NLP,LLMs,0.7
+Device Drivers,Firmware Development,0.7
+Octave,MATLAB,0.9
+IoT,Internet of Things,1.0
+AWS S3,AWS,0.7
+Invoicing,Accounts Receivable,0.8
+KiCad,Premiere Pro,0.0
+CSS3,Adaptability,0.0
+Apache Spark,Hadoop,0.7
+Inventory Management,Autodesk Inventor,0.0
+Verilog,Typography,0.0
+VBA,Excel,0.6
+Express,Express.js,1.0
+Communication,Sales,0.4
+Penetration Testing,Content Writing,0.0
+Design Thinking,Graphic Design,0.2
+Unity,Unreal Engine,0.6
+Illustrator,Logo Design,0.8
+Visual Studio Code,Visual Design,0.0
+Sentiment Analysis,NLP,0.8
+Angular,Frontend Development,0.8
+Accounts Payable,PyTorch,0.0
+GD&T,Geometric Dimensioning and Tolerancing,1.0
+Firebase,Supabase,0.7
+Meta Ads,Paid Social,0.9
+Splunk,QRadar,0.7
+Research Skills,Content Writing,0.3
+User Research,Research Paper Writing,0.1
+Supply Chain,Blockchain,0.0
+Telecalling,FPGA,0.0
+Visual Design,Graphic Design,0.9
+Statutory Audit,Auditing,0.9
+Maya,3ds Max,0.7
+Embedded C,Microcontrollers,0.8
+Accounting,Auditing,0.6
+MS Word,Microsoft Word,1.0
+Analytical Skills,Critical Thinking,0.8
+Logo Design,GD&T,0.0
+Tailwind CSS,Taxation,0.0
+LLMs,Generative AI,0.9
+Wireframing,Metasploit,0.0
+GA4,Google Analytics,1.0
+Database Management,Event Management,0.0
+VLOOKUP,Excel,0.8
+SIEM,Inside Sales,0.0
+Thermodynamics,Heat Transfer,0.7
+Ansible,Configuration Management,0.9
+Legal Research,Market Research,0.1
+Mechatronics,Robotics,0.8
+FPGA,FPGA Programming,1.0
+jQuery,Ethical Hacking,0.1
+Accounting,Payroll,0.4
+Reinforcement Learning,Time Management,0.0
+Teamwork,Nmap,0.0
+Inventory Management,Supply Chain,0.7
+AWS Lambda,Instagram Marketing,0.0
+Marketing,Sales,0.5
+Inventory Control,Control Systems,0.0
+Cold Calling,Nmap,0.0
+Cloud Security,Cybersecurity,0.7
+Graphic Design,Digital Marketing,0.3
+Colour Grading,Color Grading,1.0
+Illustration,3D Modeling,0.2
+PowerPoint,Power Electronics,0.0
+Leadership,jQuery,0.0
+Financial Analysis,Accounting,0.5
+Copywriting,Tailwind CSS,0.0
+LangChain,Redux,0.1
+Excel,MS Office,0.8
+Maya,3D Animation,0.9
+CATIA,CAD,0.9
+Bash Scripting,Bash,1.0
+Kaizen,Lean Manufacturing,0.8
+Accounting,Financial Modeling,0.4
+Tableau,Business Intelligence,0.8
+Laravel,Microcontrollers,0.0
+Public Speaking,Malware Analysis,0.0
+Illustrator,Labor Law,0.0
+Google Sheets,Spreadsheets,0.9
+Lean Six Sigma,Six Sigma,0.9
+PowerPoint,MS Office,0.8
+AI,Machine Learning,0.9
+Google Analytics,Data Analysis,0.4
+Labor Law,GraphQL,0.0
+API Integration,REST APIs,0.8
+DSP,Digital Signal Processing,1.0
+Performance Marketing,PPC,0.9
+Linux,Linux Administration,0.9
+Kali Linux,Ethical Hacking,0.8
+Statistical Modeling,Statistics,0.9
+DBMS,Operating Systems,0.3
+Microsoft SQL Server,SQL Server,1.0
+Verbal Communication,Communication,0.9
+HTML,React,0.3
+Influencer Marketing,Malware Analysis,0.0
+Kafka,Apache Kafka,1.0
+TensorFlow,Python,0.5
+UX Design,UI/UX Design,0.9
+SOC,Security Operations Center,1.0
+Wireshark,Network Analysis,0.8
+Arduino,MATLAB,0.2
+Database Design,Data Modeling,0.8
+Design Patterns,Pattern Making,0.0
+Premiere Pro,Employee Engagement,0.0
+Agile,SDLC,0.5
+Electrical Transformers,Hugging Face Transformers,0.0
+Python,Java,0.3
+Linux,C,0.3
+Flask,FastAPI,0.7
+OAuth,Authentication,0.8
+SEO,WordPress,0.3
+Videography,FPGA,0.0
+Event Management,Public Relations,0.4
+Power BI,Data Analysis,0.7
+Next.js,Nuxt.js,0.6
+Object Detection,Computer Vision,0.8
+Pandas,NumPy,0.7
+Serial Communication,Verbal Communication,0.0
+Power Query,Power BI,0.8
+Linux OS,Linux,1.0
+Advanced SQL,SQL,0.9
+Linux,Networking,0.4
+Kubernetes,Inside Sales,0.0
+Pandas,SQL,0.5
+Jetpack Compose,Android Development,0.8
+Taxation,Financial Modeling,0.2
+Information Security,Cybersecurity,0.9
+ML,Machine Learning,1.0
+Ethical Hacking,Network Security,0.7
+Design Thinking,Design Patterns,0.1
+Kubernetes,Blog Writing,0.0
+CRM,Sales,0.5
+Grafana,Kibana,0.6
+Django,Backend Development,0.8
+L&D,Learning and Development,1.0
+MongoDB,SQL,0.4
+Photoshop,Graphic Design,0.8
+SQL Queries,SQL,1.0
+Networking,Network Security,0.6
+Machine Design,Thermodynamics,0.3
+Spring Boot,Premiere Pro,0.0
+CSS,Web Development,0.6
+FastAPI,Python,0.5
+After Effects,Motion Graphics,0.9
+Shell Scripting,Linux,0.7
+Microcontrollers,PLC,0.4
+Google Cloud,Cloud Computing,0.9
+Burp Suite,Web Application Security,0.8
+Labour Laws,Labor Law,1.0
+Digital Electronics,Digital Marketing,0.0
+Technical Drawing,Engineering Drawing,1.0
+Linux,Cybersecurity,0.4
+PyTorch,Deep Learning,0.8
+Solidity,Blockchain,0.8
+Node.js,Django,0.5
+HTML5,JavaScript,0.3
+NLTK,NLP,0.8
+Adaptability,Nginx,0.0
+Corel Draw,CorelDRAW,1.0
+FreeRTOS,RTOS,0.9
+GraphQL,Verilog,0.0
+Full Stack Development,Web Development,0.9
+HTML5,CSS3,0.7
+Java,Kotlin,0.7
+HR Management,Project Management,0.2
+Actuarial Science,Statistics,0.5
+C#,.NET,0.9
+Microcontrollers,VLSI,0.3
+Animation,Game Development,0.3
+Premiere Pro,Final Cut Pro,0.7
+STAAD.Pro,Docker,0.0
+GST,Tally,0.5
+Data Structures,Structural Analysis,0.0
+MIS Reports,MIS Reporting,1.0
+React,Verilog,0.0
+AWS Lambda,Telecalling,0.0
+Inventory Management,Warehouse Management,0.7
+Infosec,Information Security,1.0
+AutoCAD,HVAC,0.3
+Kubernetes,Linux,0.4
+Illustrator,Terraform,0.0
+Photoshop,Video Editing,0.3
+Wireframing,Prototyping,0.7
+C Language,C,1.0
+Quality Control,Quality Assurance,0.6
+Critical Thinking,Problem Solving,0.8
+Email Etiquette,Written Communication,0.8
+Solid Works,SolidWorks,1.0
+Google Ads,PPC,0.9
+Finance,Statistics,0.3
+UX/UI Design,UI/UX Design,1.0
+GST,Goods and Services Tax,1.0
+Agile/Scrum,Project Management,0.6
+HTML5,HTML,1.0
+FEA,Finite Element Analysis,1.0
+Creative Thinking,Creativity,1.0
+CNC Programming,CNC Machining,0.8
+Colour Theory,Color Theory,1.0
+Social Media Management,Social Media Marketing,0.9
+Test Automation,Software Testing,0.8
+Computer Vision,Robotics,0.4
+Arduino Programming,Arduino,1.0
+Bookkeeping,Accounting,0.9
+Cryptography,Networking,0.2
+Telecalling,Customer Support,0.5
+Kafka,Keras,0.1
+Windows Server,System Administration,0.8
+Digital Marketing,Digital Signal Processing,0.0
+SwiftUI,Swift,0.5
+Accounting,Embedded C,0.0
+Equity Analysis,Equity Research,1.0
+SolidWorks,Blender,0.4
+HR Analytics,Recruitment,0.3
+Visual Design,UI Design,0.7
+Photoshop,Lightroom,0.6
+Wordpress CMS,WordPress,1.0
+FPGA,Auditing,0.0
+CCNA,AWS,0.2
+Revit,AutoCAD,0.5
+Structured Query Language,SQL,1.0
+Storyboarding,Video Production,0.5
+Accounting,Finance,0.6
+GCP,Google Cloud Platform,1.0
+Revit,BIM,0.9
+T-SQL,SQL Server,0.9
+RESTful APIs,REST APIs,1.0
+Ethical Hacking,Creative Writing,0.0
+Product Roadmapping,Product Roadmap,1.0
+Script Writing,Scriptwriting,1.0
+Unreal Engine,Game Development,0.9
+SolidWorks,Videography,0.0
+Business Development,Marketing,0.4
+Influencer Marketing,Vue.js,0.0
+DCF,Valuation,0.9
+Leadership,Nmap,0.0
+Data Viz,Data Visualization,1.0
+JUnit,TestNG,0.7
+SIEM,Influencer Marketing,0.0
+Raspberry Pi,Linux,0.4
+VFX,Soldering,0.0
+PowerBI,Power BI,1.0
+Networking,Computer Networking,1.0
+Investment Management,Portfolio Management,0.9
+HubSpot,CRM,0.8
+CI/CD Pipelines,CI/CD,1.0
+Animation,Motion Graphics,0.7
+Competitive Programming,DSA,0.8
+Unity,Game Development,0.9
+CNC Machining,Manufacturing Processes,0.6
+LoRa,Zigbee,0.6
+XGBoost,Teamwork,0.0
+Thermodynamics,JavaScript,0.0
+Google Cloud,Google Analytics,0.1
+Arduino,PCB Design,0.3
+Ansible,Puppet,0.7
+Threat Intelligence,Business Intelligence,0.1
+Auditing,After Effects,0.0
+REST API,REST APIs,1.0
+Power Query,Excel,0.7
+Interior Design,Web Design,0.1
+Cassandra,Canva,0.0
+Payroll,Figma,0.0
+Next.js,After Effects,0.0
+Wireshark,Linux,0.2
+Go,Java,0.4
+GD&T,Engineering Drawing,0.7
+Redis,Caching,0.9
+Photoshop,Canva,0.5
+Lead Generation,ASP.NET Core,0.0
+Android Development,Java,0.5
+XGBoost,LightGBM,0.8
+Embedded Systems,Robotics,0.6
+Human Resource Management,HR Management,1.0
+InDesign,Illustrator,0.5
+SketchUp,Revit,0.5
+Go,Rust,0.4
+Data Science,Statistics,0.7
+Google Sheets,Excel,0.8
+Web Design,Machine Design,0.0
+Selenium,Web Scraping,0.5
+Distributed Systems,Embedded Systems,0.1
+Content Strategy,Content Marketing,0.8
+SEO,SEM,0.6
+SASS,SaaS Sales,0.0
+Wireframing,Power Electronics,0.0
+Recruitment,Payroll,0.3
+Agile/Scrum,Scrum,0.9
+SQL,Python,0.3
+iOS App Development,iOS Development,1.0
+Google Ads,SEM,0.9
+Operations Research,Market Research,0.1
+Agile,DevOps,0.3
+MS Excel,Business Analysis,0.4
+HVAC Design,HVAC,1.0
+Firewalls,Ethical Hacking,0.3
+Scrum,Agile,0.9
+Microcontrollers,LangChain,0.0
+Soldering,PCB Assembly,0.8
+Adobe XD,UI/UX Design,0.8
+Figma,Canva,0.4
+Tableau,Excel,0.5
+Negotiation,Sales,0.6
+Excel,MS Excel,1.0
+Financial Analysis,Finite Element Analysis,0.0
+Subtitling,Transcription,0.6
+Biz Dev,Business Development,1.0
+Investment Banking,IB,1.0
+Key Account Management,Accounting,0.1
+SEO,Blog Writing,0.4
+Procurement,Vendor Management,0.7
+Technical Writing,Content Writing,0.5
+SIEM,Incident Response,0.6
+MySQL,RDBMS,0.9
+HR Management,Operations Management,0.3
+Interaction Design,UX Design,0.8
+Color Theory,Welding,0.0
+Analytical Thinking,Analytical Skills,1.0
+CICD,CI/CD,1.0
+Influencer Marketing,Terraform,0.0
+Metasploit,Penetration Testing,0.8
+React Native,Android Development,0.5
+Network Security,Cybersecurity,0.8
+Oracle Database,SQL,0.8
+UI Design,UX Design,0.7
+OOP,Java,0.5
+Machine Design,CAD,0.6
+Accounts Payable,Accounts Receivable,0.7
+Recruiting,Recruitment,1.0
+Bitbucket,Git,0.8
+SEO,SQL,0.0
+Photoshop,GIMP,0.7
+MS Word,WordPress,0.1
+Sales,Customer Service,0.4
+Google Analytics,Tableau,0.3
+Welding,Illustrator,0.0
+Audit,Auditing,1.0
+Ad Copy,Copywriting,0.9
+Photography,Photo Editing,0.5
+STM32,Embedded C,0.8
+REST APIs,Restaurant Management,0.0
+Data Entry,Big Data,0.1
+Graphic Design,Video Editing,0.4
+Fusion 360,CAD,0.9
+Machine Learning,Data Science,0.8
+OpenCV,NLP,0.3
+Socket.io,WebSockets,0.9
+Stock Market,Equity Research,0.6
+STAAD.Pro,Structural Analysis,0.8
+Auto CAD,AutoCAD,1.0
+Creative Writing,Burp Suite,0.0
+MSSQL,SQL Server,1.0
+Rust,C++,0.5
+SQL,Excel,0.3
+Blender,Photoshop,0.2
+Taxation,Redux,0.0
+C,Java,0.3
+ReactJS,React,1.0
+Customer Support,Customer Success,0.6
+Swift,SWIFT Payments,0.0
+SEO,Content Writing,0.4
+Copywriting,Soldering,0.0
+Django,Verilog,0.0
+Market Research,Business Analysis,0.4
+LangChain,LlamaIndex,0.7
+Risk Management,Credit Risk,0.6
+Embedded Systems,Management Information Systems,0.0
+Tailwind CSS,CSS,0.8
+CorelDRAW,Graphic Design,0.8
+Redis,PostgreSQL,0.3
+Competitor Analysis,Market Research,0.8
+Autodesk Fusion 360,Fusion 360,1.0
+CSS3,Onboarding,0.0
+Circuit Design,PCB Design,0.7
+Nmap,Metasploit,0.4
+PIC Microcontroller,Microcontrollers,0.9
+PHP,SolidWorks,0.0
+A/B Testing,Hypothesis Testing,0.7
+AutoCAD,Photoshop,0.1
+Written Communication,Communication,0.8
+Python,Excel,0.3
+GitHub,Git,0.9
+Scala,SCADA,0.0
+NumPy,MATLAB,0.5
+Cold Calling,VLSI,0.0
+SPSS,R,0.5
+MERN Stack,React,0.5
+HVAC,Recruitment,0.0
+Playwright,Test Automation,0.8
+Docker,AWS,0.4
+Ethical Hacking,Videography,0.0
+InDesign,Adobe InDesign,1.0
+iOS Development,Web Development,0.3
+AutoCAD,Ansys,0.3
+Trello,Asana,0.7
+User Testing,Usability Testing,1.0
+jQuery,FPGA,0.0
+Ruby on Rails,Ruby,0.5
+Embedded C,Python,0.2
+Verilog,C,0.2
+Scrum,SDLC,0.4
+Time Series Forecasting,Time Series Analysis,0.9
+Jest,Storytelling,0.0
+HR Management,DBMS,0.0
+Kubernetes,Copywriting,0.0
+Logo Designing,Logo Design,1.0
+Excel,Excellent Communication,0.0
+Recruitment,Express,0.0
+Power Electronics,Microcontrollers,0.3
+Graphic Design,Photography,0.3
+Event Planning,Event Management,0.9
+Six Sigma,Figma,0.0
+ChatGPT,Prompt Engineering,0.7
+TypeScript,C#,0.3
+AWS,Linux,0.3
+Communication,Leadership,0.4
+Blog Writing,Django,0.0
+MS Excel,Statistics,0.4
+PL/SQL,SQL,0.9
+Flutter,React Native,0.6
+Graphic Design,Motion Graphics,0.4
+GD&T,VFX,0.0
+Express,Accounts Payable,0.0
+Cadence Virtuoso,VLSI,0.8
+Swift,iOS Development,0.8
+Jira,Issue Tracking,0.9
+GANs,Generative Adversarial Networks,1.0
+Technical Writing,Technical Support,0.1
+CNC,CNC Machining,1.0
+Supply Chain,Project Management,0.3
+Usability Testing,Software Testing,0.3
+Wireframing,UX Design,0.7
+Market Research,Financial Analysis,0.3
+3D Printing,3D Modeling,0.5
+Market Research,Statistics,0.3
+PR,Public Relations,1.0
+Labor Law,CSS3,0.0
+SolidWorks,Creo,0.7
+Backend Development,Full Stack Development,0.8
+Software Testing,QA Testing,1.0
+SketchUp,3D Modeling,0.8
+STM32,Campus Hiring,0.0
+Solidity,Smart Contracts,0.9
+Python Programming,Python,1.0
+Quality Control,Six Sigma,0.6
+PCB Design,Printed Circuit Board Design,1.0
+Swift,Objective-C,0.6
+CRM,Customer Support,0.4
+Communication Protocols,Communication Skills,0.0
+White Hat Hacking,Ethical Hacking,1.0
+Embedded Linux,Linux,0.7
+Computer Vision,Deep Learning,0.7
+ExpressJS,Express.js,1.0
+Vue,Vue.js,1.0
+Bootstrap,CSS,0.8
+TailwindCSS,Tailwind CSS,1.0
+Investment Banking,Premiere Pro,0.0
+BIM,Building Information Modeling,1.0
+Marketing Strategy,Market Research,0.6
+Arduino,PLC,0.3
+React,React Native,0.7
+Support Vector Machines,Technical Support,0.0
+Data Scraping,Web Scraping,1.0
+Affiliate Marketing,Digital Forensics,0.0
+Tableau,SQL,0.3
+Wireshark,Burp Suite,0.4
+Copywriting,Django,0.0
+A/B Testing,Penetration Testing,0.1
+Terraform,CloudFormation,0.7
+DSA,C++,0.3
+SQL,Backend Development,0.4
+Machine Design,Cold Calling,0.0
+Scikit-learn,Python,0.5
+Amazon S3,AWS S3,1.0
+Node.js,Backend Development,0.8
+Project Planning,Project Management,0.9
+Communication,Content Writing,0.3
+Pattern Recognition,Pattern Making,0.0
+MATLAB,Signal Processing,0.6
+MongoDB,DynamoDB,0.6
+Community Management,Social Media Management,0.7
+Computer Networks,Computer Networking,1.0
+ELK Stack,Splunk,0.6
+gRPC,REST APIs,0.5
+Power Systems,Embedded Systems,0.2
+Employee Engagement,Event Management,0.3
+Deep Learning,AI,0.8
+Test Automation,Industrial Automation,0.1
+Mobile UI,UI Design,0.8
+FEA,FP&A,0.0
+Oscilloscope,Electronics Testing,0.8
+Flask,Python,0.5
+Java Programming,Java,1.0
+CSS,SQL,0.1
+OOPs,OOP,1.0
+Operating Systems,Computer Networks,0.3
+CRM,Customer Relationship Management,1.0
+Fashion Design,UI Design,0.1
+Social Media Marketing,Copywriting,0.4
+Wireshark,tcpdump,0.7
+SAS,SASS,0.0
+LabVIEW,PLC,0.3
+Employee Engagement,Employee Relations,0.7
+Embedded C Programming,Embedded C,1.0
+Prometheus,Datadog,0.6
+Social Media Marketing,Event Management,0.2
+Machine Learning,Cloud Computing,0.2
+Solidity,JavaScript,0.3
+VFX,Motion Graphics,0.6
+Influencer Marketing,Social Media Marketing,0.7
+Node.js,JavaScript,0.5
+Data Structures & Algorithms,DSA,1.0
+Computer Networking,Professional Networking,0.1
+HTML,WordPress,0.4
+Kubernetes,DevOps,0.7
+Jupyter,Jupyter Notebook,1.0
+Unity 3D,Unity,1.0
+Blender,Maya,0.7
+Embedded Systems,PCB Design,0.4
+HVAC,PHP,0.0
+Data Structures,DSA,0.9
+Windows Server,Active Directory,0.7
+HTML,JavaScript,0.3
+Kotlin,Dart,0.3
+Videography,Bookkeeping,0.0
+Scikit-learn,XGBoost,0.7
+Burp Suite,FPGA,0.0
+Digital Marketing,Marketing,0.8
+Statistics,Data Analysis,0.7
+Python,C++,0.3
+FEA,Thermodynamics,0.2
+Firebase,MySQL,0.3
+3D Modelling,3D Modeling,1.0
+Premiere Pro,Microservices,0.0
+Google Analytics,Web Analytics,0.9
+Recruitment,Human Resources,0.8
+TCP/IP,Computer Networks,0.8
+Cryptography,Blockchain,0.4
+HVAC,Color Theory,0.0
+Google Cloud,GCP,1.0
+AWS,GCP,0.7
+Color Grading,Video Editing,0.7
+Budgeting,Financial Planning,0.8
+Fashion Modeling,Data Modeling,0.0
+Docker,Kubernetes,0.6
+Tableau,Tally,0.1
+jQuery,XGBoost,0.1
+NodeJS,Node.js,1.0
+Stock Management,Stock Market,0.0
+EDA,Data Analysis,0.9
+Swift,Kotlin,0.5
+Google Firebase,Firebase,1.0
+Figma,UI Design,0.8
+Incident Response,SOC,0.8
+Docker,Tableau,0.1
+Marketing Strategy,Brand Management,0.6
+Nmap,Wireshark,0.5
+VLSI,Digital Electronics,0.7
+Digital Forensics,HVAC,0.0
+Scrum,Product Management,0.4
+AWS Lambda,Onboarding,0.0
+MySQL,PostgreSQL,0.7
+Excel,MS Word,0.4
+Ansible,Ansys,0.0
+Tailwind CSS,SIEM,0.1
+Ethical Hacking,Cybersecurity,0.7
+Verilog,Scikit-learn,0.0
+Microservices,Scikit-learn,0.1
+Creativity,Problem Solving,0.5
+SIEM,Security Information and Event Management,1.0
+Jira,Asana,0.7
+Leadership,Teamwork,0.5
+GitLab CI,Jenkins,0.7
+Game Development,Business Development,0.0
+AutoCAD,CAD,0.9
+Looker Studio,Dashboards,0.8
+Figma,HTML,0.2
+Vue.js,Equity Research,0.0
+Power BI,Data Visualization,0.8
+8051,Microcontrollers,0.9
+React,Django,0.2
+Burp Suite,Telecalling,0.0
+Frontend Development,Web Design,0.6
+UI Design,UI/UX Design,0.9
+Design Thinking,Critical Thinking,0.4
+Marketing Automation,Test Automation,0.1
+Business Analysis,Vibration Analysis,0.0
+Front End Development,Frontend Development,1.0
+Embedded Systems,Electronics,0.4
+PostgreSQL,SQL,0.9
+jQuery,JavaScript,0.5
+Premiere Pro,Accounts Payable,0.0
+Spring Boot,Java,0.5
+Spring Boot,Equity Research,0.0
+Project Management,Memory Management,0.0
+Microcontrollers,Digital Forensics,0.0
+Content Marketing,Digital Marketing,0.7
+Sensor Integration,Arduino,0.8
+Equity Research,Verilog,0.0
+SIEM,Public Speaking,0.0
+Databricks,Apache Spark,0.8
+Eagle PCB,PCB Design,0.9
+MATLAB,C,0.3
+Azure,GCP,0.7
+SolidWorks,AutoCAD,0.6
+Stock Market,Economics,0.3
+SystemVerilog,Verilog,0.9
+Microcontroller Programming,Microcontrollers,1.0
+SEO,Ethical Hacking,0.0
+Collaboration,Teamwork,0.9
+Telecalling,VLSI,0.0
+Deep Learning,Data Analysis,0.3
+OOP,Object Oriented Programming,1.0
+SIEM,Illustrator,0.0
+SAP FICO,Accounting,0.6
+Illustrator,CorelDRAW,0.7
+NLP,Time Management,0.0
+Scikit-learn,Machine Learning,0.8
+DAX,Power BI,0.8
+Google Data Studio,Looker Studio,1.0
+AWS,Networking,0.3
+Wireless Communication,Written Communication,0.0
+Project Management,Product Management,0.5
+Siemens NX,CATIA,0.7
+NLTK,spaCy,0.7
+DBMS,Database Management Systems,1.0
+Equity Trading,Stock Market,0.8
+Team Leadership,Lead Generation,0.0
+.NET Framework,.NET,1.0
+Conflict Resolution,Reinforcement Learning,0.0
+MySQL,SQL Server,0.7
+InDesign,Layout Design,0.9
+Oracle Database,PostgreSQL,0.7
+SMM,Social Media Marketing,1.0
+LLMs,Large Language Models,1.0
+TDD,Unit Testing,0.7
+KiCad,Reinforcement Learning,0.0
+Flexibility,Adaptability,0.9
+Figma,Photoshop,0.4
+Usability Testing,UX Design,0.7
+Linux,DevOps,0.5
+SEO,Digital Marketing,0.8
+Fundamental Analysis,Technical Analysis,0.5
+Color Grading,Microservices,0.0
+Microcontrollers,Digital Electronics,0.4
+Lead Generation,Burp Suite,0.0
+Account-Based Marketing,Accounting,0.1
+Architectural Design,Software Architecture,0.0
+Financial Analysis,Business Strategy,0.3
+Excel,Project Management,0.2
+Animation,Automation Testing,0.0
+JUnit,Unit Testing,0.9
+Jira,Scrum,0.5
+HVAC,Thermodynamics,0.5
+Training and Development,Android Development,0.0
+Wireless Communication,Communication Skills,0.0
+Telecalling,Nginx,0.0
+Git,Version Control,0.9
+CI/CD,DevOps,0.8
+Data Science,Python,0.5
+Public Key Infrastructure,Public Speaking,0.0
+Detail Oriented,Attention to Detail,1.0
+Proof Reading,Proofreading,1.0
+Six Sigma,Project Management,0.3
+User Interface Design,UI Design,1.0
+Redux,React,0.5
+Technical Writing,Copywriting,0.3
+Burp Suite,VLSI,0.0
+Social Media Marketing,Digital Marketing,0.8
+Public Speaking,Django,0.0
+STM32,ARM Cortex-M,0.9
+React,Svelte,0.6
+Prioritization,Time Management,0.9
+Digital Forensics,Penetration Testing,0.4
+Snowflake,BigQuery,0.7
+Creative Writing,Content Writing,0.6
+Interior Design,AutoCAD,0.4
+STM32,Account Management,0.0
+Microsoft Azure,Cloud Computing,0.9
+Journalism,Kubernetes,0.0
+CSS,React,0.3
+Procreate,Digital Illustration,0.8
+CFD,Computational Fluid Dynamics,1.0
+React,JavaScript,0.5
+Word Embeddings,MS Word,0.0
+Docker,SolidWorks,0.0
+SAS,SAP,0.1
+Terraform,Infrastructure as Code,0.9
+Laravel,CodeIgniter,0.7
+Raspberry Pi,Python,0.4
+VAPT,Vulnerability Assessment and Penetration Testing,1.0
+Marketing Automation,Email Marketing,0.7
+Digital Marketing,Sales,0.3
+Predictive Modeling,Machine Learning,0.9
+KiCad,Eagle PCB,0.7
+Content Writing,Graphic Design,0.1
+FPGA,VLSI,0.6
+Graphic Design,Web Design,0.5
+Soldering,Electronics,0.5
+Redis,Memcached,0.7
+Generative AI,Computer Vision,0.3
+spaCy,NLP,0.8
+Arduino,ESP32,0.7
+Power BI,SQL,0.3
+Generative AI,Lead Generation,0.0
+CFD,FEA,0.5
+Predictive Modeling,3D Modelling,0.0
+Raspberry Pi,Microcontrollers,0.6
+Accounts Payable,Machine Design,0.0
+Information Architecture,UX Design,0.7
+HTML,Machine Learning,0.1
+Account Management,PHP,0.0
+Data Modeling,3D Modeling,0.0
+CAD,Graphic Design,0.1
+Bash Scripting,Shell Scripting,0.9
+Canva,Social Media Graphics,0.8
+Manual Testing,Automation Testing,0.5
+Unity,Community Management,0.0
+Ethical Hacking,Web Application Security,0.7
+Color Grading,Machine Design,0.0
+Time Management,Database Management,0.0
+GST,GD&T,0.0
+Branding,Brand Management,0.9
+ROS,Robot Operating System,1.0
+SQL,Relational Databases,0.9
+Embedded C,Firmware Development,0.9
+Decision Trees,Decision Making,0.1
+AutoCAD,STAAD.Pro,0.3
+Investment Banking,Financial Modeling,0.7
+CodeIgniter,PHP,0.5
+Ethical Hacking,SOC,0.4
+Communication,Interpersonal Skills,0.7
+Financial Modeling,Financial Analysis,0.8
+Digital Marketing,Digital Forensics,0.0
+MS Excel,Supply Chain,0.2
+Blog Writing,Nginx,0.0
+Econometrics,Statistics,0.7
+dplyr,Pandas,0.6
+Data Analysis,Python,0.5
+PTC Creo,Creo,1.0
+Go Language,Golang,1.0
+RPi,Raspberry Pi,1.0
+AWS Lambda,CATIA,0.0
+Blender,Cinema 4D,0.7
+Arduino,Embedded Systems,0.8
+Seaborn,Data Visualization,0.8
+Pentesting,Penetration Testing,1.0
+Creative Writing,Soldering,0.0
+Selenium WebDriver,Selenium,1.0
+Frontend Development,Backend Development,0.4
+Investment Banking,Valuation,0.7
+Audacity,Audio Editing,0.9
+Vue.js,JavaScript,0.5
+Python,JavaScript,0.3
+Unity,C#,0.5
+Prompt Engineering,LLMs,0.7
+Graphic Design,Social Media Marketing,0.3
+Lean Manufacturing,Six Sigma,0.7
+R Language,R,1.0
+C++,Java,0.4
+Metasploit,Burp Suite,0.5
+Canva,Video Editing,0.2
+Social Media Marketing,Email Marketing,0.4
+Django,Ruby on Rails,0.5
+HR,Human Resources,1.0
+IoT,Networking,0.3
+Unit Testing,Debugging,0.4
+Candidate Sourcing,Recruitment,0.9
+IoT,Cloud Computing,0.3
+Google Ads,CSS3,0.0
+Digital Marketing,Public Relations,0.4
+Tableau,Data Visualization,0.8
+Influencer Marketing,GD&T,0.0
+System Design,Graphic Design,0.0
+Web Accessibility,UX Design,0.5
+Graphic Design,Circuit Design,0.0
+C Programming,C,1.0
+Arduino,FPGA,0.3
+Nmap,Redux,0.1
+PHP,PPC,0.0
+HTML,Web Development,0.6
+RESTful API,REST API,1.0
+Quick Learner,Adaptability,0.6
+Journalism,GraphQL,0.0
+MATLAB,AutoCAD,0.2
+MLflow,MLOps,0.8
+ASP.NET Core,KiCad,0.0
+CSS3,Leadership,0.0
+Lead Generation,Reinforcement Learning,0.0
+Machine Learning,Python,0.5
+User Research,Graphic Design,0.2
+SPSS,Statistical Analysis,0.8
+Organizational Skills,Time Management,0.8
+Embedded C,Payroll,0.0
+Leadership,Decision Making,0.6
+Ubuntu,Linux,0.9
+Final Cut Pro,Video Editing,0.9
+Performance Management,Payroll,0.3
+Smart Contracts,Blockchain,0.8
+SPSS,SAS,0.6
+MySQL,PHP,0.3
+Simulink,Control Systems,0.6
+XGBoost,Machine Learning,0.8
+TS,TypeScript,1.0
+Telecalling,Embedded C,0.0
+Quantity Surveying,Structural Analysis,0.3
+WordPress,Keyword Research,0.1
+Event Management,Event-Driven Architecture,0.0
+Figma,User Research,0.3
+Payroll,Nginx,0.0
+Recruitment,Onboarding,0.5
+React,Frontend Development,0.8
+Financial Analysis,Circuit Analysis,0.0
+Translation,Localization,0.7
+User Research,Market Research,0.3
+Shopify,WordPress,0.5
+Lead Generation,Sales,0.7
+Data Entry,Data Analysis,0.2
+ROS,Robotics,0.8
+VLSI,Campus Hiring,0.0
+SCM,Supply Chain Management,1.0
+Equity Research,Welding,0.0
+Arduino,Microcontrollers,0.8
+Design Thinking,UX Design,0.6
+Performance Marketing,Digital Marketing,0.8
+Bank Reconciliation,Accounting,0.8
+OpenCV,Image Processing,0.9
+Data Preprocessing,Data Cleaning,0.9
+Public Speaking,Content Writing,0.2
+Financial Accounting,Accounting,0.9
+Malware Analysis,Network Security,0.3
+Embedded Systems,Firmware Development,0.9
+HRM,HR Management,1.0
+MS Word,MS Office,0.8
+Instagram Marketing,Social Media Marketing,0.9
+Brand Management,Nmap,0.0
+Ethical Hacking,Inside Sales,0.0
+Wireshark,Packet Analysis,0.9
+User Research,UI Design,0.3
+Excel,Data Visualization,0.4
+Usability Testing,Penetration Testing,0.1
+RAG,LLMs,0.8
+Advanced Excel,Excel,0.9
+PySpark,Apache Spark,0.9
+AWS Lambda,Heat Transfer,0.0
+Kali Linux,Linux,0.8
+Zoho CRM,CRM,0.9
+Memory Management,Database Management,0.1
+Cypress,Test Automation,0.8
+Scala,Java,0.5
+Ubuntu,CentOS,0.7
+Cassandra,NoSQL,0.8
+Docker,Git,0.3
+Pivot Tables,Excel,0.8
+Video Editing,Motion Graphics,0.6
+Operating Systems,Linux,0.5
+Prompt Engineering,Reverse Engineering,0.1
+Django,FastAPI,0.7
+Scrum,Project Management,0.6
+Scrapy,Web Scraping,0.9
+MS Word,PowerPoint,0.4
+Kotlin,Power BI,0.1
+Windows Server,Linux,0.3
+Looker Studio,Power BI,0.7
+Tally,Financial Modeling,0.2
+Welding,CNC Machining,0.3
+SIEM,Penetration Testing,0.3
+Natural Language Processing,Order Processing,0.0
+Soldering,Metasploit,0.0
+PCB Design,Next.js,0.0
+Information Architecture,Computer Architecture,0.1
+Webflow,Framer,0.7
+LTspice,Circuit Simulation,0.9
+Project Management,Team Management,0.5
+Market Research,Business Development,0.4
+Verilog,Digital Electronics,0.6
+Power Electronics,Power BI,0.0
+Financial Modeling,Valuation,0.8
+Research Paper Writing,Academic Writing,0.9
+Auditing,CATIA,0.0
+HR Analytics,Data Analysis,0.6
+Django,Telecalling,0.0
+Employee Engagement,HR Management,0.7
+Teamwork,Interpersonal Skills,0.7
+Customer Service,Customer Support,1.0
+OSINT,Threat Intelligence,0.7
+Next.js,Remix,0.7
+Software Development,Learning and Development,0.0
+Java,JavaScript,0.3
+GD&T,Creative Writing,0.0
+ERP,Enterprise Resource Planning,1.0
+STM32,Microcontrollers,0.9
+Economics,Finance,0.5
+DynamoDB,NoSQL,0.8
+Responsive Design,CSS,0.8
+Fusion 360,3D Modeling,0.8
+Vue.js,Onboarding,0.0
+Burp Suite,HVAC,0.0
+Payroll,Vue.js,0.0
+Airflow,Prefect,0.7
+Machine Learning,Robotics,0.3
+Mailchimp,HubSpot,0.5
+Podcast Editing,Audio Editing,0.9
+SEO,Google Analytics,0.5
+E-commerce,Ecommerce,1.0
+SEO,Content Marketing,0.5
+Digital Forensics,Machine Design,0.0
+NextJS,Next.js,1.0
+App Development,Mobile App Development,1.0
+Figma,UI/UX Design,0.8
+Sprint Planning,Scrum,0.9
+AI,Robotics,0.4
+React.js,React,1.0
+Jenkins,Journalism,0.0
+Altium Designer,PCB Design,0.9
+Brand Management,Graphic Design,0.2
+MySQL,Java,0.3
+PPC,Pay Per Click Advertising,1.0
+Pandas,Python,0.5
+Swift,Java,0.3
+3D Modeling,AR/VR,0.4
+XGBoost,Telecalling,0.0
+R,Python,0.5
+Redshift,Snowflake,0.7
+DCF,Discounted Cash Flow,1.0
+Mobile UI,Android Development,0.4
+Logo Design,PCB Design,0.0
+Stock Photography,Stock Market,0.0
+VMware,VirtualBox,0.6
+Google Sheets,Google Ads,0.1
+Campus Hiring,Verilog,0.0
+Premiere Pro,Ansible,0.0
+Arduino,C++,0.5
+Recruitment,Logo Design,0.0
+Support Vector Machines,Customer Support,0.0
+HTML,CSS,0.7
+SolidWorks,Autodesk Inventor,0.7
+Script Writing,JavaScript,0.0
+I2C,SPI,0.8
+Pandas,Data Cleaning,0.8
+Malware Analysis,Telecalling,0.0
+MS SQL,Microsoft SQL Server,1.0
+ETL,Data Engineering,0.8
+Nmap,Logo Design,0.0
+Selenium,Playwright,0.7
+Affiliate Marketing,Scikit-learn,0.0
+CapCut,Video Editing,0.8
+Documentation,Technical Writing,0.9
+Data Structures,Data Science,0.2
+Financial Modelling,Financial Modeling,1.0
+ASP.NET,.NET,0.9
+FP&A,Financial Planning and Analysis,1.0
+Zigbee,Bluetooth Low Energy,0.5
+Figma,Prototyping,0.8
+Translation,Content Writing,0.3
+Technical Writing,Creative Writing,0.3
+Unreal Engine 5,Unreal Engine,1.0
+Data Structures,Data Visualization,0.1
+Version Control Systems,Version Control,1.0
+Cold Calling,Microservices,0.0
+Data Visualization,Visual Merchandising,0.1
+Product Owner,Product Management,0.9
+Story Writing,Creative Writing,0.9
+Hugging Face,NLP,0.8
+Microcontrollers,Inside Sales,0.0
+Unity,AR/VR,0.7
+Teamwork,PHP,0.0
+Digital Illustration,Digital Electronics,0.0
+ETL,HTML,0.0
+PCB Design,Electronics,0.7
+Reinforcement Learning,Computer Vision,0.3
+Nginx,Onboarding,0.0
+Microsoft Excel,Excel,1.0
+Embedded System,Embedded Systems,1.0
+RL,Reinforcement Learning,1.0
+Attention to Detail,Proofreading,0.3
+Manual Testing,Penetration Testing,0.2
+Web3,Blockchain,0.9
+Power Electronics,PyTorch,0.0
+CI/CD,Continuous Integration and Deployment,1.0
+Kubernetes,Container Orchestration,0.9
+Data Science,Data Analysis,0.7
+Journalism,Express,0.0
+Accounting,Economics,0.3
+Agile and Scrum,Agile/Scrum,1.0
+PowerPoint,MS PowerPoint,1.0
+Website Development,Web Development,1.0
+Amazon EC2,AWS EC2,1.0
+Payroll,VLSI,0.0
+Ansys,Bookkeeping,0.0
+Proofreading,jQuery,0.0
+UI/UX,UI/UX Design,1.0
+Selenium,Java,0.3
+GST,Auditing,0.3
+Cost Accounting,Financial Accounting,0.7
+AngularJS,Angular,0.8
+Requirements Gathering,Business Analysis,0.8
+CSS,JavaScript,0.3
+GitHub Actions,CI/CD,0.8
+Illustration,Graphic Design,0.6
+Back-end Development,Backend Development,1.0
+Fundamental Analysis,Malware Analysis,0.0
+PHP,Conflict Resolution,0.0
+Scikit-learn,TensorFlow,0.5
+R,SAS,0.5
+UX Writing,UX Design,0.4
+Lead Generation,Code Generation,0.0
+SQL,Business Analysis,0.3
+Miro,FigJam,0.7
+Postman,API Testing,0.8
+Robotics,3D Printing,0.3
+AWS,Azure,0.7
+Customer Success,Account Management,0.7
+Telecalling,Cold Calling,0.9
+Jenkins,GitHub Actions,0.7
+Financial Modeling,3D Modeling,0.0
+Project Coordination,Project Management,0.9
+Grafana,Monitoring,0.8
+Hypothesis Testing,Statistics,0.8
+KiCad,PCB Design,0.9
+R Programming,R,1.0
+Data Entry,MS Excel,0.5
+Premiere Pro,Adobe Premiere Pro,1.0
+NumPy,Python,0.5
+ROS,RTOS,0.2
+Godot,Game Development,0.8
+iOS Development,Mobile App Development,0.8
+Employee Engagement,GraphQL,0.0
+React,TensorFlow,0.1
+Canva,Graphic Design,0.6
+Ansible,Heat Transfer,0.0
+Project Management,Leadership,0.4
+React,Figma,0.2
+iOS,iOS Development,1.0
+BigQuery,Data Warehousing,0.8
+Interior Design,Database Design,0.0
+AWS Lambda,AWS,0.7
+Metasploit,Logo Design,0.0
+Gen AI,Generative AI,1.0
+Tableau,Python,0.2
+GitLab,Git,0.8
+Airflow,Data Pipelines,0.8
+Employee Onboarding,Onboarding,1.0
+Frontend Development,Web Development,0.8
+AutoCAD,2D Drafting,0.9
+Journalism,Content Writing,0.6
+Storyboarding,UX Design,0.2
+Wireframes,Wireframing,1.0
+Burp Suite,Account Management,0.0
+Logo Design,Branding,0.6
+User Flows,Wireframing,0.7
+CSS3,CSS,1.0
+MATLAB,LabVIEW,0.5
+LangChain,Spring Boot,0.1
+Employee Engagement,Laravel,0.0
+Business Development,Sales,0.8
+Conflict Resolution,PyTorch,0.0
+Product Roadmap,Product Management,0.8
+Prompt Engineering,Generative AI,0.7
+Abaqus,FEA,0.9
+Product Design,Product Management,0.3
+JUnit,PyTest,0.6
+Blockchain,DBMS,0.2
+Power BI,PowerPoint,0.2
+Financial Modeling,MS Excel,0.5
+Software Testing,Cybersecurity,0.2
+Illustrator,After Effects,0.3
+Firebase,Android Development,0.4
+Credit Risk,Credit Analysis,0.9
+Redis,Reddit Marketing,0.0
+jQuery,Time Management,0.0
+Financial Statement Analysis,Financial Analysis,0.9
+Tailwind CSS,Accounts Payable,0.0
+Risk Management,Auditing,0.4
+Financial Modeling,Data Modeling,0.1
+Cold Calling,Scikit-learn,0.0
+IAM,Identity and Access Management,1.0
+Nmap,Soldering,0.0
+On-Page SEO,SEO,0.9
+Typography,Machine Design,0.0
+Dynamo DB,DynamoDB,1.0
+SolidWorks,Ansys,0.4
+Arduino Uno,Arduino,1.0
+Data Visualisation,Data Visualization,1.0
+JS,JavaScript,1.0
+Auditing,Logo Design,0.0
+Deep Learning,Machine Learning,0.8
+Influencer Marketing,Public Relations,0.5
+Labor Law,Microservices,0.0
+Robotics,CAD,0.3
+Affiliate Marketing,Influencer Marketing,0.6
+HTML,UI Design,0.3
+Data Structures,Databases,0.2
+Social Engineering,Network Security,0.3
+Tableau,Data Analysis,0.7
+Bookkeeping,PyTorch,0.0
+SQL,Machine Learning,0.2
+Pen Testing,Penetration Testing,1.0
+CPP,C++,1.0
+Google Ads,Malware Analysis,0.0
+ReactJS,Angular,0.6
+Nessus,Vulnerability Assessment,0.8
+Neural Networks,Computer Networks,0.1
+PyTest,Unit Testing,0.9
+Embedded C,Java,0.2
+MCU,Microcontrollers,1.0
+Social Media Handling,Social Media Management,1.0
+Operations Management,Supply Chain,0.6
+Spring Boot,KiCad,0.0
+Photoshop,Shopify,0.0
+OpenCV,Computer Vision,0.8
+DotNet,.NET,1.0
+API Development,REST APIs,0.9
+Android Studio,Android Development,0.9
+Cloud Security,AWS,0.5
+Investment Banking,Auditing,0.3
+Article Writing,Content Writing,0.9
+Spring Boot,Spring,0.9
+Data Engineering,Data Visualization,0.3
+Tally,Accounting,0.8
+DSA,Problem Solving,0.3
+Webflow,WordPress,0.6
+Spring Boot,Backend Development,0.8
+Figma,Illustrator,0.4
+Arduino,IoT,0.7
+Computer Vision,NLP,0.4
+Agile Methodology,Agile,1.0
+Fundamental Analysis,Equity Research,0.8
+Nessus,OpenVAS,0.7
+C++,JavaScript,0.3
+VueJS,Vue.js,1.0
+Labor Law,GD&T,0.0
+Mongo DB,MongoDB,1.0
+Microsoft Power BI,Power BI,1.0
+Robotic Process Automation,Industrial Automation,0.2
+UX Design,Product Management,0.3
+JWT,Authentication,0.8
+Videography,Video Editing,0.5
+SASS,CSS,0.9
+ETL,Extract Transform Load,1.0
+Proteus,LTspice,0.7
+C++,C#,0.4
+Data Engineering,SQL,0.5
+CFD,Fluid Mechanics,0.6
+Credit Analysis,Auditing,0.3
+Malware Analysis,Affiliate Marketing,0.0
+Usability Testing,User Research,0.8
+Seaborn,Matplotlib,0.9
+Simulink,MATLAB,0.8
+Site Reliability Engineering,SRE,1.0
+Script Writing,Shell Scripting,0.0
+ReactJS,React.js,1.0
+Chef,Cooking,0.0
+Persuasion,Negotiation,0.8
+Time Management,Adaptability,0.2
+Selenium,Postman,0.3
+Git,Jira,0.2
+Business Strategy,Strategy Consulting,0.8
+Power BI,Dashboards,0.8
+Keyword Research,SEO,0.8
+BI,Business Intelligence,1.0
+Machine Learning,CNC Machining,0.0
+Scriptwriting,Video Editing,0.3
+G-Code,CNC Programming,0.9
+DBMS,SQL,0.8
+Redux,Premiere Pro,0.0
+Illustrator,Adobe Illustrator,1.0
+Prometheus,Tally,0.0
+Ansible,Chef,0.7
+MQTT,IoT,0.7
+Load Testing,Performance Testing,0.9
+Mobile App Development,Web Development,0.3
+Ansys,Abaqus,0.7
+User Personas,User Research,0.7
+Android Development,Mobile App Development,0.8
+Automobile Engineering,IC Engines,0.7
+MS Excel,Accounting,0.4
+Performance Management,HR Management,0.7
+Data Analysis,Product Management,0.3
+Typography,UI Design,0.4
+Logo Design,Labor Law,0.0
+Payroll Processing,Payroll,1.0
+Vue.js,Data Engineering,0.1
+Linux,Git,0.3
+Creative Writing,Welding,0.0
+Supply Chain,SAP,0.4
+Academic Writing,Technical Writing,0.6
+IoT,Embedded Systems,0.7
+Equity Research,ASP.NET Core,0.0
+Spark,Apache Spark,1.0
+SCADA,IoT,0.4
+STAAD.Pro,Next.js,0.0
+Team Work,Teamwork,1.0
+React Native,Mobile App Development,0.8
+Verilog,RTL Design,0.9
+Web Design,UI Design,0.7
+CircleCI,GitHub Actions,0.7
+Information Architecture,Information Security,0.1
+VHDL,FPGA,0.8
+VLSI,Auditing,0.0
+Nmap,Network Scanning,0.9
+Vue,Svelte,0.6
+DaVinci Resolve,Video Editing,0.9
+Balance Sheet,Financial Statements,0.9
+AI,Artificial Intelligence,1.0
+Figma,Sketch,0.7
+SQLite,MySQL,0.7
+Communication,Customer Support,0.5
+Motion Graphics,Interaction Design,0.3
+Snowflake,Data Warehousing,0.8
+Prompt Engineering,Machine Learning,0.3
+Team Management,Leadership,0.9
+Multimeter,Oscilloscope,0.5
+Business Analysis,Product Management,0.5
+Power BI,Business Intelligence,0.8
+SRE,DevOps,0.9
+Django,Laravel,0.5
+ESP32,IoT,0.8
+Photography,Video Editing,0.3
+SEO,Welding,0.0
+Xcode,iOS Development,0.9
+Matplotlib,Data Visualization,0.8
+Laravel,Scikit-learn,0.1
+Logo Design,UI Design,0.3
+Business Intelligence,Data Analysis,0.7
+PLC,Programmable Logic Controllers,1.0
+ggplot2,R,0.5
+Image Processing,Payroll Processing,0.0
+Auditing,Svelte,0.0
+Flutter,Penetration Testing,0.1
+Microcontrollers,Embedded Systems,0.9
+NLP,CATIA,0.0
+Figma,Wireframing,0.8
+Google Ads,Google Analytics,0.5
+Media Relations,Public Relations,0.9
+Supply Chain,Supply Chain Management,1.0
+Machine Learning,E-learning Development,0.0
+Lead Generation,Power Generation,0.0
+Videography,After Effects,0.3
+PLC Programming,PLC,1.0
+Fullstack Development,Full Stack Development,1.0
+WordPress,CMS,0.9
+Telecalling,Jenkins,0.0
+Robotic Process Automation,Robotics,0.2
+Typography,Graphic Design,0.7
+CNC Machining,Employee Engagement,0.0
+Public Speaking,Ansys,0.0
+Mobile Application Development,Mobile App Development,1.0
+UX Research,User Research,1.0
+SQL,NoSQL,0.4
+Threat Modeling,3D Modeling,0.0
+Metasploit,Conflict Resolution,0.0
+Poster Design,Graphic Designing,0.9
+Ruby,Jewelry Design,0.0
+Graphic Designing,Graphic Design,1.0
+AWS Lambda,Figma,0.0
+CATIA,Ansible,0.0
+SolidWorks,Telecalling,0.0
+Open CV,OpenCV,1.0
+Creativity,Graphic Design,0.2
+Wireshark,Networking,0.5
+Proofreading,Content Writing,0.5
+Google Analytics,Google Tag Manager,0.6
+Soldering,PyTorch,0.0
+Google AdWords,Google Ads,1.0
+HMI Design,PLC,0.7
+Electrical Machines,Power Systems,0.6
+Raspberry Pi,Embedded Systems,0.7
+MySQL,MariaDB,0.9
+Prometheus,Proofreading,0.0
+Jira Software,Jira,1.0
+Communication,Presentation Skills,0.7
+Power BI,Excel,0.5
+STM32,Copywriting,0.0
+Image Editing,Photo Editing,0.9
+Spring Boot,ASP.NET Core,0.5
+SIEM,Tally,0.0
+Digital Marketing,Market Research,0.3
+HVAC,Docker,0.0
+Burp Suite,GST Filing,0.0
+System Administration,Linux Administration,0.8
+AWS,DevOps,0.5
+2D Animation,3D Animation,0.5
+Market Research,Sales,0.3
+Node,Node.js,1.0
+Database Management,DBMS,1.0
+Photoshop,Image Editing,0.9
+Unity,Godot,0.6
+Copywriting,Creative Writing,0.5
+Accounting,Taxation,0.6
+SolidWorks,Fusion 360,0.7
+Stock Market,Accounting,0.2
+Surveys,Market Research,0.7
+Arduino,STM32,0.6
+CNN,Deep Learning,0.8
+DSA,System Design,0.3
+Gantt Charts,Project Planning,0.8
+Pandas,PySpark,0.6
+ISO 27001,Penetration Testing,0.2
+LinkedIn Recruiter,Recruitment,0.8
+React,Employee Engagement,0.0
+Recruitment,Learning and Development,0.3
+Financial Analysis,Data Analysis,0.4
+Express.js,Flask,0.5
+FPGA,PCB Design,0.3
+Tally,QuickBooks,0.7
+Fast Learner,Quick Learner,1.0
+Express.js,NestJS,0.7
+C,CSS,0.1
+GenAI,Generative AI,1.0
+Java,Jira,0.1
+Spring Boot,Bookkeeping,0.0
+Python,C,0.3
+CNN,Convolutional Neural Networks,1.0
+Sales Prospecting,Lead Generation,0.9
+Leadership,Redux,0.0
+Distributed Systems,Distribution Management,0.0
+Hugging Face,LLMs,0.8
+Dashboards,Data Visualization,0.9
+TypeScript,JavaScript,0.9
+Raspberry Pi,IoT,0.7
+Telecalling,Prometheus,0.0
+CNC Machining,Premiere Pro,0.0
+Scriptwriting,Creative Writing,0.7
+RNN,Recurrent Neural Networks,1.0
+Hibernate,Java,0.5
+PHP,Ruby,0.3
+Blender,3D Modeling,0.9
+Business Analysis,Data Analysis,0.5
+GD&T,Lead Generation,0.0
+Income Tax Filing,Taxation,0.9
+Video Editing,Social Media Marketing,0.3
+GraphQL,REST APIs,0.6
+Public Relations,Content Writing,0.3
+Embedded C,C,0.8
+GD&T,Conflict Resolution,0.0
+Web Development,SEO,0.2
+VAPT,Penetration Testing,0.9
+Onboarding,Wireframing,0.0
+Node.js,Computer Vision,0.1
+CRM,Email Marketing,0.3
+CFD,DCF,0.0
+DaVinci,DaVinci Resolve,1.0
+Zoho CRM,Salesforce,0.7
+React,UI/UX Design,0.2
+Photoshop,Premiere Pro,0.3
+React-Native,React Native,1.0
+HR,HR Management,1.0
+3D Printing,CAD,0.5
+Data Analytics,Data Analysis,1.0
+Ansys,Nginx,0.0
+SQL Server,SQL,0.9
+QuickBooks,Accounting,0.8
+Internal Audit,Auditing,0.9
+GraphQL,Taxation,0.0
+Scikit-learn,jQuery,0.1
+Account Management,Welding,0.0
+Vue.js,CNC Machining,0.0
+UX Writing,Copywriting,0.5
+Sound Design,Audio Editing,0.7
+Requirement Gathering,Requirements Gathering,1.0
+VLSI,VLSI Design,1.0
+Express,Copywriting,0.0
+Excel,PowerPoint,0.4
+Splunk,SIEM,0.9
+SolidWorks,3D Modeling,0.8
+Tableau,Power BI,0.7
+JMeter,Performance Testing,0.9
+Digital Logic Design,Digital Electronics,0.9
+Research Skills,Academic Writing,0.5
+Tally,Photoshop,0.0
+ETABS,STAAD.Pro,0.7
+Accounting,Equity Research,0.3
+Angular,Node.js,0.3
+Notion,Confluence,0.7
+Digital Forensics,Email Marketing,0.0
+Web Development,Game Development,0.2
+AWS,Cloud Computing,0.9
+Tally,SAP,0.4
+Android,Android Development,1.0
+Rails,Ruby on Rails,1.0
+MongoDB,NoSQL,0.9
+SOC,Security Monitoring,0.9
+Accounts Payable,UX Research,0.0
+Android Development,iOS Development,0.5
+Proteus,Multisim,0.7
+Blockchain,Web Development,0.3
+Java,C#,0.6
+Online Marketing,Digital Marketing,1.0
+Brand Management,SolidWorks,0.0
+Communication,Communication Skills,1.0
+Digital Forensics,Incident Response,0.6
+Excel,Spreadsheets,0.9
+FastAPI,Apache Spark,0.0
+Altium Designer,SolidWorks,0.1
+InDesign,Spring Boot,0.0
+Canva,Hugging Face,0.0
+Jetpack Compose,GitHub Actions,0.0
+CorelDRAW,Proteus,0.0
+Cassandra,Terraform,0.0
+Tableau,Asana,0.0
+InDesign,Ansible,0.0
+Zoho Books,Asana,0.0
+SAP,Trello,0.0
+KiCad,Google Ads,0.0
+Node.js,Burp Suite,0.0
+Redis,Apache Spark,0.1
+Hugging Face,Slack,0.0
+HTML,SwiftUI,0.2
+Redis,Metasploit,0.0
+Laravel,Ansys,0.0
+FastAPI,HubSpot,0.0
+Looker Studio,Jetpack Compose,0.0
+SolidWorks,Nmap,0.0
+Canva,NumPy,0.0
+PyTorch,Fusion 360,0.0
+Matplotlib,CATIA,0.0
+Tableau,Mailchimp,0.1
+Google Analytics,Zoho Books,0.0
+Power BI,Revit,0.0
+SAP,Jira,0.0
+HubSpot,Notion,0.0
+Sketch,Jetpack Compose,0.0
+Flask,Asana,0.0
+SEO,C++,0.0
+Power BI,Apache Spark,0.2
+InDesign,CSS,0.1
+Tableau,Spring Boot,0.0
+Qlik Sense,LTspice,0.0
+Jetpack Compose,Fusion 360,0.0
+Canva,Proteus,0.0
+Bootstrap,Jetpack Compose,0.2
+Fusion 360,Selenium,0.0
+Jetpack Compose,ESP32,0.0
+Flutter,Google Ads,0.0
+Sketch,SolidWorks,0.0
+Qlik Sense,JMeter,0.0
+PyTorch,DaVinci Resolve,0.0
+Ansys,Python,0.0
+Figma,KiCad,0.0
+Excel,Angular,0.0
+Jetpack Compose,Revit,0.0
+jQuery,React Native,0.2
+Google Analytics,Jira,0.0
+Power BI,Nessus,0.0
+Sketch,Tableau,0.0
+Sketch,Asana,0.0
+Adobe XD,Matplotlib,0.0
+Canva,JMeter,0.0
+PyTorch,Proteus,0.0
+Node.js,Metasploit,0.0
+Metasploit,Cypress,0.1
+FastAPI,Nessus,0.0
+CorelDRAW,Revit,0.0
+Qlik Sense,CATIA,0.0
+Django,HubSpot,0.0
+Photoshop,Selenium,0.0
+Figma,SolidWorks,0.0
+Tableau,Nessus,0.0
+Tableau,Jetpack Compose,0.0
+Power BI,Hugging Face,0.1
+Redis,Notion,0.0
+SEO,C#,0.0
+Revit,Nessus,0.0
+Figma,Nessus,0.0
+Jetpack Compose,Cypress,0.0
+FastAPI,Burp Suite,0.0
+Mailchimp,Postman,0.0
+FreeRTOS,Cypress,0.0
+Apache Spark,Asana,0.0
+OpenCV,DaVinci Resolve,0.0
+Google Cloud,HubSpot,0.0
+CorelDRAW,Matplotlib,0.0
+Hugging Face,Jira,0.0
+Looker Studio,Revit,0.0
+SwiftUI,Google Analytics,0.0
+CATIA,C++,0.0
+Nmap,Cypress,0.1
+Firebase,Burp Suite,0.1
+Azure,Metasploit,0.1
+GitHub Actions,LTspice,0.0
+Sketch,Fusion 360,0.0
+Scikit-learn,Trello,0.0
+Nessus,Cypress,0.1
+Jetpack Compose,Proteus,0.0
+MySQL,Android Studio,0.0
+React Native,Arduino,0.0
+Matplotlib,LTspice,0.0
+CorelDRAW,Hugging Face,0.0
+Jetpack Compose,Asana,0.0
+Jira,JMeter,0.0
+Pandas,CATIA,0.0
+Google Cloud,Apache Spark,0.0
+Tailwind CSS,AutoCAD,0.0
+Altium Designer,CATIA,0.1
+FastAPI,Jira,0.0
+Tableau,Jira,0.0
+SAP,Notion,0.0
+Power BI,Jira,0.0
+Qlik Sense,Fusion 360,0.0
+Canva,Terraform,0.0
+Jetpack Compose,HubSpot,0.0
+Matplotlib,Nmap,0.0
+TensorFlow,Fusion 360,0.0
+FreeRTOS,JMeter,0.0
+Figma,Jetpack Compose,0.0
+Jetpack Compose,Jenkins,0.0
+Asana,JUnit,0.0
+Fusion 360,Blender,0.1
+Canva,PyTorch,0.0
+Asana,Selenium,0.0
+SAP,JMeter,0.0
+Illustrator,KiCad,0.0
+FastAPI,Asana,0.0
+Metasploit,HubSpot,0.0
+AWS,HubSpot,0.0
+Sketch,Matplotlib,0.0
+Android Studio,Proteus,0.0
+Google Analytics,Slack,0.0
+FastAPI,Metasploit,0.0
+Hugging Face,Notion,0.0
+Canva,Fusion 360,0.0
+Matplotlib,Premiere Pro,0.0
+Altium Designer,AutoCAD,0.1
+Adobe XD,Jetpack Compose,0.0
+Revit,Zoho Books,0.0
+Adobe XD,CATIA,0.0
+Laravel,Revit,0.0
+Tailwind CSS,Jenkins,0.0
+Figma,Hugging Face,0.0
+Canva,Spring Boot,0.0
+Ansible,Trello,0.1
+Tailwind CSS,SwiftUI,0.2
+FastAPI,Hugging Face,0.0
+SAP,Asana,0.0
+ESP32,Nessus,0.0
+Jetpack Compose,Metasploit,0.0
+CorelDRAW,Looker Studio,0.0
+Revit,Asana,0.0
+CorelDRAW,Jetpack Compose,0.0
+AutoCAD,Mailchimp,0.0
+Sketch,Proteus,0.0
+HTML,Matplotlib,0.0
+Cassandra,Kubernetes,0.0
+Node.js,HubSpot,0.0
+Looker Studio,Jira,0.0
+FastAPI,Jetpack Compose,0.1
+Scikit-learn,Fusion 360,0.0
+Looker Studio,Asana,0.0
+FreeRTOS,Selenium,0.0
+Keras,Zoho Books,0.0
+AWS,Blender,0.0
+Canva,GitHub Actions,0.0
+Sketch,Express.js,0.0
+jQuery,Mailchimp,0.0
+Flutter,Cypress,0.0
+Nessus,Jira,0.0
+Google Cloud,Metasploit,0.1
+Figma,Looker Studio,0.0
+Qlik Sense,Jira,0.0
+Revit,SAP,0.0
+Figma,Revit,0.0
+Azure,HubSpot,0.0
+Revit,Jira,0.0
+Looker Studio,Zoho Books,0.1
+Tableau,FastAPI,0.0
+Looker Studio,Trello,0.0
+Android Studio,Terraform,0.0
+Google Cloud,Cypress,0.0
+CorelDRAW,OpenCV,0.0
+Canva,Revit,0.0
+Looker Studio,JMeter,0.0
+NumPy,LTspice,0.0
+CorelDRAW,AutoCAD,0.0
+Terraform,Metasploit,0.1
+Redis,Kubernetes,0.0
+Looker Studio,Google Analytics,0.1
+Redis,Cypress,0.0
+React,Spring Boot,0.2
+Figma,Blender,0.2
+Proteus,Fusion 360,0.1
+CorelDRAW,Laravel,0.0
+Jetpack Compose,CATIA,0.0
+FreeRTOS,CATIA,0.1
+Canva,SolidWorks,0.0
+React Native,AutoCAD,0.0
+Bootstrap,Laravel,0.2
+Matplotlib,Postman,0.0
+PyTorch,Revit,0.0
+React Native,JMeter,0.0
+KiCad,AutoCAD,0.1
+Adobe XD,KiCad,0.0
+Django,Docker,0.2
+AWS,Tally,0.0
+Spring Boot,Metasploit,0.0
+Keras,Fusion 360,0.0
+Fusion 360,DaVinci Resolve,0.1
+CATIA,Nessus,0.0
+Metasploit,Selenium,0.1
+Looker Studio,Jenkins,0.0
+Sketch,Hugging Face,0.0
+Flask,AWS,0.2
+Power BI,Notion,0.0
+Adobe XD,Fusion 360,0.0
+Fusion 360,Asana,0.0
+Figma,OpenCV,0.0
+ESP32,Zoho Books,0.0
+HubSpot,Python,0.0
+Bootstrap,Apache Spark,0.0
+Zoho Books,Trello,0.0
+Hugging Face,Revit,0.0
+Firebase,After Effects,0.0
+Sketch,Altium Designer,0.0
+Figma,AutoCAD,0.0
+Sketch,OpenCV,0.0
+Qlik Sense,FastAPI,0.0
+Power BI,Asana,0.0
+Revit,Trello,0.0
+Looker Studio,CATIA,0.0
+Canva,Nessus,0.0
+Flask,HubSpot,0.0
+Flask,Revit,0.0
+HubSpot,Postman,0.0
+Adobe XD,Altium Designer,0.0
+Looker Studio,Fusion 360,0.0
+Adobe XD,Django,0.0
+Canva,CATIA,0.0
+Revit,Notion,0.0
+Tableau,CATIA,0.0
+CorelDRAW,KiCad,0.0
+Django,Asana,0.0
+Android Studio,Altium Designer,0.0
+Power BI,FastAPI,0.0
+Power BI,Zoho Books,0.1
+Proteus,DaVinci Resolve,0.0
+Revit,JMeter,0.0
+Pandas,AutoCAD,0.0
+Matplotlib,Fusion 360,0.0
+Proteus,C++,0.0
+React,QuickBooks,0.0
+Redis,SolidWorks,0.0
+Sketch,AutoCAD,0.0
+ESP32,Jira,0.0
+Firebase,Cypress,0.0
+Canva,Looker Studio,0.0
+Matplotlib,Wireshark,0.0
+Metasploit,Asana,0.0
+Ansible,JMeter,0.2
+TensorFlow,Proteus,0.0
+Adobe XD,Hugging Face,0.0
+Looker Studio,Nmap,0.0
+FreeRTOS,Metasploit,0.0
+MongoDB,Terraform,0.0
+HTML,Jira,0.0
+Canva,Zoho Books,0.0
+LTspice,Ansys,0.1
+Power BI,Scikit-learn,0.1
+CorelDRAW,Altium Designer,0.0
+Angular,Ansible,0.0
+Canva,Tableau,0.0
+Canva,Notion,0.0
+Kubernetes,NumPy,0.0
+Power BI,HubSpot,0.1
+Sketch,React,0.1
+Premiere Pro,Cypress,0.0
+Illustrator,Raspberry Pi,0.0
+Android Studio,QuickBooks,0.0
+Tableau,Revit,0.0
+Jenkins,Metasploit,0.1
+FastAPI,Zoho Books,0.0
+Hugging Face,Fusion 360,0.0
+Pandas,Tally,0.0
+Adobe XD,SolidWorks,0.0
+Photoshop,Ansible,0.0
+HubSpot,Cypress,0.0
+HubSpot,Asana,0.0
+Qlik Sense,Zoho Books,0.1
+Revit,Google Analytics,0.0
+Canva,Jetpack Compose,0.0
+Jetpack Compose,Altium Designer,0.0
+Jetpack Compose,SolidWorks,0.0
+Burp Suite,Mailchimp,0.0
+Proteus,SolidWorks,0.1
+Flask,Hugging Face,0.0
+Firebase,HubSpot,0.0
+Terraform,HubSpot,0.0
+MySQL,Jira,0.0
+Canva,Asana,0.0
+Google Analytics,JMeter,0.0
+Looker Studio,GitHub Actions,0.0
+ESP32,Cypress,0.0
+Jetpack Compose,JMeter,0.0
+Fusion 360,Nessus,0.0
+Looker Studio,Notion,0.0
+Laravel,Nessus,0.0
+FreeRTOS,Nessus,0.0
+Revit,Metasploit,0.0
+React Native,CATIA,0.0
+Ansys,Trello,0.0
+Canva,Matplotlib,0.0
+React Native,Scikit-learn,0.0
+Power BI,PyTorch,0.1
+Firebase,Asana,0.0
+Google Cloud,CATIA,0.0
+CorelDRAW,Nmap,0.0
+Nessus,Notion,0.0
+Zoho Books,Postman,0.0
+Jetpack Compose,Selenium,0.0
+Canva,Bootstrap,0.1
+Hugging Face,Asana,0.0
+InDesign,Slack,0.0
+Flask,Burp Suite,0.0
+Hugging Face,Nessus,0.0
+Figma,Altium Designer,0.0
+Canva,Qlik Sense,0.0
+Altium Designer,JUnit,0.0
+Hugging Face,Google Analytics,0.0
+HubSpot,Tally,0.0
+Cassandra,Flutter,0.0
+CorelDRAW,Fusion 360,0.0
+Sketch,DaVinci Resolve,0.2
+Bootstrap,Selenium,0.1
+Canva,TensorFlow,0.0
+Canva,OpenCV,0.0
+Jetpack Compose,Burp Suite,0.0
+Azure,Cypress,0.0
+Proteus,PHP,0.0
+Illustrator,AutoCAD,0.0
+KiCad,SolidWorks,0.1
+MySQL,OpenCV,0.0
+FastAPI,Revit,0.0
+Sketch,Looker Studio,0.0
+OpenCV,Fusion 360,0.0
+Tableau,PHP,0.1
+Burp Suite,HubSpot,0.0
+Photoshop,OpenCV,0.0
+MySQL,Keras,0.0
+Looker Studio,Nessus,0.0
+Spring Boot,HubSpot,0.0
+Sketch,Nessus,0.0
+Angular,After Effects,0.0
+Canva,Google Analytics,0.1
+Power BI,JMeter,0.0
+Tableau,Altium Designer,0.0
+Photoshop,Notion,0.0
+MySQL,Flutter,0.0
+Matplotlib,Revit,0.0
+Apache Spark,Zoho Books,0.0
+Fusion 360,QuickBooks,0.0
+OpenCV,CATIA,0.0
+OpenCV,NumPy,0.3
+Spring Boot,Proteus,0.0
+Vue.js,AWS,0.0
+ESP32,Metasploit,0.0
+SEO,SAP,0.0
+Proteus,CATIA,0.1
+Express.js,Metasploit,0.0
+Canva,FastAPI,0.0
+GitHub Actions,Nessus,0.1
+Django,Metasploit,0.0
+OpenCV,Blender,0.0
+Qlik Sense,Revit,0.0
+Qlik Sense,Scikit-learn,0.1
+CorelDRAW,SolidWorks,0.0
+QuickBooks,C++,0.0
+FastAPI,Notion,0.0
+SwiftUI,Slack,0.0
+MongoDB,QuickBooks,0.0
+Notion,C#,0.0
+Firebase,Postman,0.0
+Qlik Sense,Ansys,0.0
+Qlik Sense,Nessus,0.0
+CSS,Express.js,0.2
+Scikit-learn,CATIA,0.0
+Jetpack Compose,Nessus,0.0
+SolidWorks,Nessus,0.0
+Figma,CATIA,0.0
+Qlik Sense,Hugging Face,0.1
+Canva,Jira,0.0
+Flask,QuickBooks,0.0
+Canva,Altium Designer,0.0
+Figma,Zoho Books,0.0
+Zoho Books,Jira,0.0
+Angular,Wireshark,0.0
+Firebase,Apache Spark,0.0
+QuickBooks,C#,0.0
+Excel,QuickBooks,0.1
+InDesign,Angular,0.1
+OpenCV,Ansys,0.0
+Sketch,CATIA,0.0
+Altium Designer,Postman,0.0
+Redis,Terraform,0.0
+FastAPI,Google Analytics,0.0
+Firebase,Metasploit,0.1
+Sketch,Revit,0.0
+Tableau,Notion,0.0
+Kubernetes,HubSpot,0.0
+Flask,Nessus,0.0
+Altium Designer,Wireshark,0.0
+Laravel,Cypress,0.2
+Nessus,HubSpot,0.0
+Canva,FreeRTOS,0.0
+ESP32,Google Analytics,0.0
+Jetpack Compose,FreeRTOS,0.0
+SwiftUI,Keras,0.0
+Vue.js,Node.js,0.2
+Sketch,Java,0.0
+Adobe XD,Tailwind CSS,0.1
+Figma,Matplotlib,0.0
+Metasploit,Zoho Books,0.0
+Burp Suite,Postman,0.1
+CorelDRAW,Nessus,0.0
+Figma,Fusion 360,0.0
+jQuery,Google Ads,0.0
+LTspice,Blender,0.0
+GitHub Actions,Asana,0.1
+Tailwind CSS,Ansible,0.0
+Scikit-learn,Google Ads,0.0
+Matplotlib,JUnit,0.0
+Nessus,Asana,0.0
+CATIA,Asana,0.0
+Proteus,Nessus,0.0
+CorelDRAW,Tableau,0.0
+Sketch,KiCad,0.0
+Illustrator,Altium Designer,0.0
+Nessus,QuickBooks,0.0
+Zoho Books,Notion,0.0
+Proteus,Ansys,0.1
+Altium Designer,Asana,0.0
+Node.js,QuickBooks,0.0
+Qlik Sense,jQuery,0.0
+Tableau,Hugging Face,0.1
+Canva,Power BI,0.0
+Looker Studio,FastAPI,0.0
+InDesign,JMeter,0.0
+FastAPI,FreeRTOS,0.0
+Asana,Cypress,0.0
+Power BI,Google Analytics,0.1
+SAP,JUnit,0.0
+InDesign,SEO,0.1
+Scikit-learn,Revit,0.0
+Canva,PHP,0.0
+TensorFlow,LTspice,0.0
+Mechanism Design,Switchgear,0
+Siemens NX,Surveying,0.1
+SAP2000,Signal Processing,0
+CATIA,Metrology,0.2
+Switchgear,CNC Programming,0.1
+Thermodynamics,Soldering,0
+Machine Design,Quality Control,0.2
+HyperMesh,VLSI,0
+House Wiring,Verilog,0.2
+CATIA,Bar Bending Schedule,0.1
+SolidWorks,ETAP,0
+Concrete Technology,RTOS,0
+SolidWorks,VLSI,0
+Mechanism Design,Substation Design,0
+Thermodynamics,SAP2000,0.1
+Machine Design,VLSI,0
+Civil 3D,Welding,0
+SAP2000,FPGA Programming,0
+Geotechnical Engineering,PCB Design,0
+Finite Element Analysis,Lean Manufacturing,0.2
+PLC Programming,Lean Manufacturing,0.1
+SCADA,Embedded C,0.2
+Mechanism Design,Electrical Machines,0
+Signal Processing,Quality Control,0
+Concrete Technology,Relay Protection,0
+SCADA,CNC Programming,0.1
+Creo,Verilog,0
+Creo,STAAD.Pro,0.1
+Bar Bending Schedule,Kaizen,0
+Thermodynamics,Surveying,0.1
+IC Engines,Lean Manufacturing,0.2
+Heat Transfer,Relay Protection,0
+STAAD.Pro,5S,0
+Relay Protection,RTOS,0.2
+STAAD.Pro,CNC Machining,0
+Autodesk Inventor,CNC Programming,0.2
+IC Engines,Switchgear,0
+Relay Protection,Kaizen,0.1
+Siemens NX,Embedded C,0
+Transformers,Antenna Design,0.2
+Fusion 360,Quantity Surveying,0.1
+Site Supervision,PLC Programming,0
+Creo,Substation Design,0
+Surveying,Production Planning,0
+Signal Processing,CNC Programming,0
+FPGA Programming,Lean Manufacturing,0
+Creo,Civil 3D,0.1
+Finite Element Analysis,PLC Programming,0
+Substation Design,Lean Manufacturing,0.1
+Microcontrollers,Metrology,0
+Structural Analysis,Soldering,0
+CATIA,Lean Manufacturing,0.2
+Primavera P6,Switchgear,0
+Siemens NX,PLC Programming,0
+Sheet Metal Design,Substation Design,0
+VLSI,Kaizen,0
+Thermodynamics,Six Sigma,0.2
+ETABS,Substation Design,0
+Surveying,House Wiring,0
+Bar Bending Schedule,Antenna Design,0
+SolidWorks,Signal Processing,0
+IC Engines,Structural Analysis,0.1
+Sheet Metal Design,Bar Bending Schedule,0.1
+Bar Bending Schedule,Power Systems,0
+Primavera P6,PCB Design,0
+IC Engines,Six Sigma,0.2
+House Wiring,PCB Design,0.2
+GD&T,Switchgear,0
+Machine Design,Civil 3D,0.1
+Electrical Machines,Quality Control,0.1
+CATIA,Welding,0.2
+Concrete Technology,Welding,0
+Primavera P6,Metrology,0
+Verilog,Metrology,0
+Total Station,CNC Programming,0
+CATIA,Highway Engineering,0.1
+Thermodynamics,Kaizen,0.2
+Relay Protection,Microcontrollers,0.2
+Civil 3D,Lean Manufacturing,0
+Fusion 360,Revit,0.1
+ANSYS,Production Planning,0.2
+ANSYS,Welding,0.2
+Revit,VLSI,0
+CATIA,Electrical Machines,0
+FPGA Programming,Production Planning,0
+SolidWorks,Switchgear,0
+IC Engines,Welding,0.2
+Site Supervision,VLSI,0
+Switchgear,Lean Manufacturing,0.1
+Heat Transfer,CNC Machining,0.2
+SCADA,Six Sigma,0.1
+Surveying,FPGA Programming,0
+Verilog,Lean Manufacturing,0
+ANSYS,House Wiring,0
+VLSI,Metrology,0
+IC Engines,Antenna Design,0
+Machine Design,Welding,0.2
+Total Station,Transformers,0
+PLC Programming,Antenna Design,0.2
+Thermodynamics,VLSI,0
+STAAD.Pro,PCB Design,0
+PLC Programming,Soldering,0.2
+STAAD.Pro,Embedded C,0
+Estimation and Costing,Relay Protection,0
+Quantity Surveying,FPGA Programming,0
+Geotechnical Engineering,CNC Programming,0
+CATIA,Quality Control,0.2
+Site Supervision,Welding,0
+Structural Analysis,Verilog,0
+House Wiring,Welding,0.1
+CATIA,Power Systems,0
+Thermodynamics,ETABS,0.1
+HyperMesh,Kaizen,0.2
+ETABS,Relay Protection,0
+Estimation and Costing,Lean Manufacturing,0
+Revit,Soldering,0
+House Wiring,Six Sigma,0.1
+Siemens NX,Signal Processing,0
+Sheet Metal Design,FPGA Programming,0
+Civil 3D,SCADA,0
+CATIA,Surveying,0.1
+Switchgear,FPGA Programming,0.2
+Finite Element Analysis,Estimation and Costing,0.1
+Estimation and Costing,CNC Machining,0
+ANSYS,Highway Engineering,0.1
+Fusion 360,Relay Protection,0
+Thermodynamics,Structural Analysis,0.1
+VLSI,5S,0
+Bar Bending Schedule,PLC Programming,0
+Siemens NX,Soldering,0
+IC Engines,Geotechnical Engineering,0.1
+Verilog,Kaizen,0
+HyperMesh,SCADA,0
+SCADA,Quality Control,0.1
+Concrete Technology,Verilog,0
+Primavera P6,Relay Protection,0
+Power Systems,Lean Manufacturing,0.1
+Creo,Revit,0.1
+Concrete Technology,Signal Processing,0
+ANSYS,Concrete Technology,0.1
+Structural Analysis,RTOS,0
+Heat Transfer,Embedded C,0
+STAAD.Pro,Antenna Design,0
+Revit,ETAP,0
+Estimation and Costing,Six Sigma,0
+Autodesk Inventor,Signal Processing,0
+Sheet Metal Design,Total Station,0.1
+HyperMesh,Geotechnical Engineering,0.1
+House Wiring,FPGA Programming,0.2
+Transformers,5S,0.1
+Concrete Technology,Transformers,0
+Thermodynamics,Revit,0.1
+Highway Engineering,ETAP,0
+Geotechnical Engineering,FPGA Programming,0
+Highway Engineering,PLC Programming,0
+Machine Design,Highway Engineering,0.1
+IC Engines,Quantity Surveying,0.1
+HyperMesh,SAP2000,0.1
+Concrete Technology,Electrical Machines,0
+Finite Element Analysis,Total Station,0.1
+Thermodynamics,Relay Protection,0
+Structural Analysis,House Wiring,0
+Surveying,VLSI,0
+Surveying,CNC Machining,0
+Mechanism Design,Quantity Surveying,0.1
+Revit,Verilog,0
+Microcontrollers,CNC Machining,0
+Civil 3D,Embedded C,0
+Machine Design,STAAD.Pro,0.1
+Highway Engineering,CNC Machining,0
+HyperMesh,RTOS,0
+Autodesk Inventor,Kaizen,0.2
+Thermodynamics,CNC Programming,0.2
+Embedded C,Metrology,0
+Total Station,Relay Protection,0
+Sheet Metal Design,Highway Engineering,0.1
+Microcontrollers,Welding,0
+Power Systems,Six Sigma,0.1
+ETABS,Antenna Design,0
+HyperMesh,PCB Design,0
+Quantity Surveying,Substation Design,0
+Civil 3D,Signal Processing,0
+Quantity Surveying,PCB Design,0
+Highway Engineering,Quality Control,0
+Finite Element Analysis,Highway Engineering,0.1
+Switchgear,VLSI,0.2
+Concrete Technology,Embedded C,0
+Mechanism Design,Metrology,0.2
+Concrete Technology,House Wiring,0
+ANSYS,Power Systems,0
+Relay Protection,Six Sigma,0.1
+Autodesk Inventor,Embedded C,0
+ANSYS,SCADA,0
+Bar Bending Schedule,Lean Manufacturing,0
+Thermodynamics,Bar Bending Schedule,0.1
+ETABS,CNC Programming,0
+HyperMesh,Quantity Surveying,0.1
+SAP2000,RTOS,0
+SolidWorks,Relay Protection,0
+Primavera P6,5S,0
+PCB Design,Lean Manufacturing,0
+Machine Design,House Wiring,0
+GD&T,ETABS,0.1
+ANSYS,Metrology,0.2
+ETABS,Signal Processing,0
+Power Systems,Production Planning,0.1
+Autodesk Inventor,Estimation and Costing,0.1
+Primavera P6,Quality Control,0
+Estimation and Costing,Electrical Machines,0
+Bar Bending Schedule,Relay Protection,0
+Primavera P6,Verilog,0
+Estimation and Costing,PCB Design,0
+Surveying,ETAP,0
+Thermodynamics,Substation Design,0
+GD&T,PCB Design,0
+Autodesk Inventor,Concrete Technology,0.1
+Antenna Design,5S,0
+Thermodynamics,Embedded C,0
+CATIA,Kaizen,0.2
+ETABS,Switchgear,0
+Mechanism Design,VLSI,0
+Quantity Surveying,Signal Processing,0
+Power Systems,PCB Design,0.2
+Power Systems,Kaizen,0.1
+CATIA,RTOS,0
+PCB Design,Kaizen,0
+SolidWorks,Primavera P6,0.1
+Quantity Surveying,Verilog,0
+Transformers,Welding,0.1
+Primavera P6,Soldering,0

@@ -1,0 +1,101 @@
+skill_a,skill_b,score
+Kotlin,Android Development,0.75
+Video Editing,Premiere Pro,0.85
+Sales,Rust,0
+Kotlin,Bookkeeping,0
+Web Development,Business Development,0
+Wireless Networks,Neural Networks,0
+Selenium,Automation Testing,0.83
+Kubernetes,Sketching,0
+Game Development,Game Theory,0
+Postgres,PostgreSQL,1
+SolidWorks,CATIA,0.76
+NodeJS,Node,1
+Hadoop,Tableau,0.2
+Spring Boot,Bootstrap,0
+ReactJS,Next.js,0.75
+Digital Marketing,Google Analytics,0.55
+STM32,ARM Cortex-M Programming,0.78
+PLC Programming,SCADA,0.55
+Power Systems,Power BI,0
+Logo Design,Circuit Design,0
+Financial Modelling,Business Analysis,0.4
+Kubernetes,K8s,1
+PHP,Ruby on Rails,0.3
+MATLAB,Digital Signal Processing,0.5
+Tailwind,Tailwind CSS,1
+MongoDB,Firebase,0.5
+Very Large Scale Integration,VLSI,1
+Copywriting,Content Writing,0.8
+Amazon Web Services,AWS,1
+Market Research,Assembly Language,0
+Time Series Forecasting,Reinforcement Learning,0.2
+Data Entry,Data Science,0.1
+Git,CI/CD,0.4
+Email Marketing,Influencer Marketing,0.4
+Cyber Security,Illustration,0
+InDesign,Linux Administration,0
+Azure DevOps,AWS Lambda,0.3
+Talent Acquisition,Java,0
+Redis,Kafka,0.2
+Low Fidelity Prototyping,Wireframing,0.9
+Adobe XD,Figma,0.8
+PCB Soldering,Public Speaking,0
+Linux,Docker,0.4
+JMeter,Manual Testing,0.3
+Ethical Hacking,Penetration Testing,0.9
+Scikit-learn,Sklearn,1
+Antenna Design,FPGA Programming,0.2
+OOPs,Object Oriented Programming,1
+Payroll Management,Recruitment,0.3
+Email Marketing,Sheet Metal Design,0
+3D Printing,Fusion 360,0.5
+Cryptography,Digital Forensics,0.3
+Unity,Blender,0.3
+Flask,Django,0.7
+ROS,Technical Writing,0
+Canva,Adobe Illustrator,0.4
+C,C++,0.7
+ANSYS,CNC Programming,0.2
+Web Scraping,Web Design,0.1
+Software Testing,Material Testing,0
+Embedded C,Arduino IDE,0.7
+Lightroom,After Effects,0.3
+Statistics,Machine Learning,0.5
+SQL,Advanced Excel,0.3
+Version Control,Control Systems,0
+Dart,Flutter,0.83
+TypeScript,HVAC,0
+UI Design,Front End Development,0.45
+SQL,MySQL,0.93
+PowerPoint Presentations,MS PowerPoint,1
+Blockchain,Photography,0
+Event Management,Deep Learning,0
+Cold Calling,Jenkins,0
+Database Design,Graphic Design,0
+PPC Campaigns,Google Ads,0.89
+PowerBI,MS Power BI,1
+Embedded Systems,Operating Systems,0.3
+Customer Support,AutoCAD,0
+Digital Electronics,Power Electronics,0.48
+Computer Networks,Network Marketing,0
+Video Editing,MongoDB,0
+Accounting Software,Tally ERP,0.89
+SEO,Search Engine Optimization,1
+React Native,Swift,0.34
+Thermodynamics,Fluid Mechanics,0.45
+NLP,Natural Language Processing,1
+Data Structures and Algorithms,DSA,1
+VHDL,Verilog,0.76
+Angular,Vue.js,0.65
+C Sharp,C#,1
+Product Photography,Product Management,0
+CCNA,Network Security,0.58
+PCB Designing,PCB Layout Design,1
+Machine Design,Machine Learning,0
+Adobe Photoshop,Photoshop,1
+Go,Golang,1
+Solidity,SolidWorks,0
+Pandas,Data Visualization,0.44
+TensorFlow,PyTorch,0.77
+Content Creation,Social Media Marketing,0.56

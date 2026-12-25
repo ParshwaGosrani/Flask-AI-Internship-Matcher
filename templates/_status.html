@@ -1,0 +1,4 @@
+{% macro status_badge(status) %}
+{% set colours = {'Shortlisted': 'bg-primary-subtle text-primary-emphasis', 'Accepted': 'text-bg-success', 'Rejected': 'text-bg-danger'} %}
+<span class="badge rounded-pill {{ colours.get(status, 'text-bg-secondary') }}">{{ status or 'Applied' }}</span>
+{% endmacro %}

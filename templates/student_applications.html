@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% from '_status.html' import status_badge %}
+
+{% block title %}My Applications{% endblock %}
+
+{% block content %}
+<div class="page">
+    <h1 class="h3 mb-4">My applications</h1>
+
+    {% for application in applications %}
+    {% set internship = internships.get(application.internship_id, {}) %}
+    <div class="card mb-3">
+        <div class="card-body p-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <h2 class="h5 mb-0">{{ internship.position_offered or 'Internship no longer available' }}</h2>
+                {{ status_badge(application.status) }}
+            </div>
+            <p class="text-muted mb-0">
+                <strong>{{ company_names.get(internship.employer_id) or 'Unknown' }}</strong>
+                {% if internship.location_of_work %}&middot; {{ internship.location_of_work }}{% endif %}
+                {% if internship.stipend %}&middot; {{ internship.stipend }}{% endif %}
+            </p>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-3">
+                <span class="text-muted">Applied on {{ application.applied_at.strftime('%d %b %Y') }}</span>
+                {% if application.status != 'Rejected' %}
+                <form method="post" action="{{ url_for('withdraw_application', internship_id=application.internship_id) }}" onsubmit="return confirm('Withdraw this application?');">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <button type="submit" class="btn btn-outline-danger btn-sm">Withdraw</button>
+                </form>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    {% else %}
+    <div class="card">
+        <div class="card-body p-4 text-center">
+            <p>You haven't applied to any internships yet.</p>
+            <a href="{{ url_for('student_matches') }}" class="btn btn-primary">See My Matches</a>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,183 @@
+/* Sits on top of Bootstrap. Colours are set through Bootstrap's own variables where it has them. */
+:root {
+    --teal: #005c6e;
+    --teal-dark: #00485a;
+    --ink: #1f2d3a;
+    --line: #dce4e9;
+    --bs-link-color-rgb: 0, 92, 110;
+    --bs-link-hover-color-rgb: 0, 72, 90;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7f8;
+    color: #33424f;
+}
+
+h1, h2, h3,
+.h3, .h4, .h5, .h6 {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+main {
+    padding: 2.5rem 0 4rem;
+}
+
+/* Page widths: short enough to read comfortably on a laptop */
+.page {
+    max-width: 46rem;
+    margin-inline: auto;
+}
+
+.page-narrow {
+    max-width: 27rem;
+    margin-inline: auto;
+}
+
+/* Menu */
+.site-nav {
+    background: var(--teal);
+}
+
+.site-nav .navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.site-nav .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    border-radius: 8px;
+    padding: 0.45rem 0.9rem;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link.show {
+    color: #fff;
+}
+
+.site-nav .nav-link[aria-current] {
+    color: #fff;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.dropdown-menu {
+    --bs-dropdown-link-active-bg: var(--teal);
+}
+
+/* Cards and forms */
+.card {
+    --bs-card-border-color: var(--line);
+    --bs-card-border-radius: 12px;
+    --bs-card-inner-border-radius: 11px;
+}
+
+.form-label {
+    font-weight: 500;
+    color: var(--ink);
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 0.65rem 0.9rem;
+}
+
+.form-control:focus,
+.tags:focus-within {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 0.2rem rgba(0, 92, 110, 0.2);
+}
+
+/* A box with its button on the same line, or above it on a phone */
+.beside-button {
+    flex: 1 1 14rem;
+    width: auto;
+    min-width: 0;
+}
+
+/* Buttons */
+.btn {
+    --bs-btn-border-radius: 8px;
+    --bs-btn-font-weight: 500;
+}
+
+.btn:not(.btn-sm) {
+    --bs-btn-padding-x: 1.1rem;
+    --bs-btn-padding-y: 0.55rem;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--teal);
+    --bs-btn-border-color: var(--teal);
+    --bs-btn-hover-bg: var(--teal-dark);
+    --bs-btn-hover-border-color: var(--teal-dark);
+    --bs-btn-active-bg: var(--teal-dark);
+    --bs-btn-active-border-color: var(--teal-dark);
+    --bs-btn-disabled-bg: var(--teal);
+    --bs-btn-disabled-border-color: var(--teal);
+    --bs-btn-focus-shadow-rgb: 0, 92, 110;
+}
+
+.btn-outline-secondary {
+    --bs-btn-color: var(--ink);
+    --bs-btn-border-color: #b4c0c9;
+}
+
+/* Skill, score and status labels */
+.badge {
+    --bs-badge-font-size: 0.8rem;
+    --bs-badge-font-weight: 500;
+    --bs-badge-padding-x: 0.75em;
+    --bs-badge-padding-y: 0.45em;
+}
+
+/* Boxes where skills are typed as tags (see app.js) */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0.5rem;
+}
+
+.tags ul {
+    display: contents;
+    list-style: none;
+}
+
+.tags li {
+    display: flex;
+    align-items: center;
+    background: #e3eef0;
+    color: var(--ink);
+    border-radius: 6px;
+    padding-left: 0.65rem;
+    overflow-wrap: anywhere;
+}
+
+.tags li.new {
+    background: #d1e7dd;
+    color: #0a3622;
+}
+
+.tags li button {
+    border: 0;
+    background: none;
+    color: inherit;
+    min-width: 2rem;
+    min-height: 2rem;
+    border-radius: 6px;
+}
+
+.tags li button:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.tags input {
+    flex: 1;
+    min-width: min(17rem, 100%);
+    border: 0;
+    outline: 0; /* the box around it shows the focus */
+    background: none;
+    padding: 0.2rem 0.4rem;
+}

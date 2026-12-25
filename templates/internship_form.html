@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% set heading = 'Edit internship' if internship._id else 'Post an internship' %}
+{% block title %}{{ heading }}{% endblock %}
+
+{% block content %}
+<div class="page">
+    <h1 class="h3 mb-4">{{ heading }}</h1>
+    <div class="card">
+        <div class="card-body p-4">
+            <form method="post">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <div class="mb-3">
+                    <label for="position_offered" class="form-label">Position</label>
+                    <input type="text" class="form-control" id="position_offered" name="position_offered" value="{{ internship.position_offered }}" placeholder="e.g., Software Engineer Intern" required>
+                </div>
+                <div class="mb-3">
+                    <label for="required_skills" class="form-label">Required skills</label>
+                    <input type="text" class="form-control" id="required_skills" name="required_skills" value="{{ internship.required_skills }}" data-tags="Type a skill, then press Enter" aria-describedby="required-skills-help" required>
+                    <div class="form-text" id="required-skills-help">Separate skills with a comma. Each one counts equally, so list only what matters.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="description" class="form-label">Description</label>
+                    <textarea class="form-control" id="description" name="description" rows="5" placeholder="What will the intern do and learn?">{{ internship.description }}</textarea>
+                </div>
+                <div class="row g-3 mb-4">
+                    <div class="col-sm-6">
+                        <label for="location_of_work" class="form-label">Location</label>
+                        <input type="text" class="form-control" id="location_of_work" name="location_of_work" value="{{ internship.location_of_work }}" placeholder="e.g., Pune, MH (Hybrid) or Remote" required>
+                    </div>
+                    <div class="col-sm-6">
+                        <label for="stipend" class="form-label">Stipend</label>
+                        <input type="text" class="form-control" id="stipend" name="stipend" value="{{ internship.stipend }}" placeholder="e.g., ₹15,000/month">
+                    </div>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                    <button type="submit" class="btn btn-primary">Save Internship</button>
+                    <a href="{{ url_for('employer_profile') }}" class="btn btn-outline-secondary">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block title %}InternMatch: internships that fit your skills{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5 mt-lg-4">
+    <h1 class="display-5 fw-bold">Find internships that fit your skills</h1>
+    <p class="lead mx-auto" style="max-width: 38rem">InternMatch compares your skills and interests with each internship, then shows you what fits, why it fits, and what to learn next.</p>
+</div>
+
+<div class="row g-4 justify-content-center">
+    <div class="col-md-6 col-lg-5">
+        <div class="card h-100">
+            <div class="card-body p-4 d-flex flex-column">
+                <h2 class="h4">For students</h2>
+                <ol class="ps-3 mb-4">
+                    <li>Add your skills, or upload your resume.</li>
+                    <li>See your best matches, with the skills you have and the ones to learn.</li>
+                    <li>Apply with one click and follow your applications.</li>
+                </ol>
+                <div class="mt-auto d-flex flex-wrap align-items-center gap-3">
+                    <a href="{{ url_for('student_signup') }}" class="btn btn-primary">Find Internships</a>
+                    <a href="{{ url_for('student_login') }}">Log in</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-5">
+        <div class="card h-100">
+            <div class="card-body p-4 d-flex flex-column">
+                <h2 class="h4">For employers</h2>
+                <ol class="ps-3 mb-4">
+                    <li>Post one or more internships.</li>
+                    <li>Students whose skills fit see them in their matches.</li>
+                    <li>Review applicants, with the best match first.</li>
+                </ol>
+                <div class="mt-auto d-flex flex-wrap align-items-center gap-3">
+                    <a href="{{ url_for('employer_signup') }}" class="btn btn-primary">Post an Internship</a>
+                    <a href="{{ url_for('employer_login') }}">Log in</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
